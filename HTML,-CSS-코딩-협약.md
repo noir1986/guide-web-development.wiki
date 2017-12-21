@@ -79,14 +79,22 @@ HTML은 해당 DTD의 명세에 맞게 작성하며, W3C validation을 통과해
 영문 소문자 사용
 DTD를 제외한 모든 요소와 애트리뷰트는 소문자로 작성한다.
 
+| 잘못된 예 | 올바른 예 |
+| ------------- |------------- |
+| &lt;SPAN Class="desc"&gt;간단한 설명&lt;/SPAN&gt; | &lt;span class="desc"&gt;간단한 설명&lt;/span&gt; | 
+| &lt;IMG SRC="/IMG/THUMB.jpg" alt="섬네일"&gt; | &lt;img src="/img/thumb.jpg" alt="섬네일"&gt; | 
+
 C. 애트리뷰트값 표기
 애트리뷰트값은 큰따옴표(" ")로 묶는다
 
-D. Character entity references 사용
+D. Character Entity References 사용
 특수 기호는 문자 엔티티 참조를 사용하여 코드로 변환한다. 자세한 사항은 아래 경로에서 확인할 수 있다.
 단, 아포스트로피(‘)는 &#39;로 선언한다.
-HTML 4.01의 Character entity references: http://www.w3.org/TR/html4/sgml/entities.html
-HTML 5의 Character references: http://www.w3.org/TR/html5/syntax.html#character-references
+* HTML 4.01의 Character entity references: http://www.w3.org/TR/html4/sgml/entities.html
+* HTML 5의 Character references: http://www.w3.org/TR/html5/syntax.html#character-references
+
+>특수기호를 Character entity references로 변환하지 않으면, 브라우저가 이를 시작/종료 요소나 애트리뷰트로 잘못 해석할 수 있다.<br>
+>자동으로 생성되는 링크의 경로나 이미지의 alt값에도 Character Entity References가 바르게 적용되도록 한다.
 
 E. 스크립트 선언 지양
 Javascript를 사용하되 태그에 inline방식으로 사용하는 이벤트 속성 및 스크립트는 HTML 산출물에 선언하지
