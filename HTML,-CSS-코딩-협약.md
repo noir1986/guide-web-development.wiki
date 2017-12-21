@@ -118,6 +118,19 @@ document.getElementById("user_id").addEventListener("focus",function(e) {
 }, false);
 &lt;/script&gt;
 </code></pre>
+
 ### 들여쓰기
+
 ### 빈 줄
-### 문서 형식 정의(Document Type Definition, DTD)
+
+의미 있는 객체를 구분하기 위하여 코드 그룹 간 1줄씩 빈 줄을 만드는 것은 허용한다. 빈 줄의 간격은 1줄을 초과하지 않는다.
+
+### 문서 형식 정의 (Document Type Definition, DTD)
+
+**1. 선언**
+
+HTML 문서는 반드시 DTD를 선언한다.
+
+### 인코딩 (Ecoding)
+
+### 주석
