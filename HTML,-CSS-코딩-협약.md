@@ -97,5 +97,18 @@ D. Character Entity References 사용
 >자동으로 생성되는 링크의 경로나 이미지의 alt값에도 Character Entity References가 바르게 적용되도록 한다.
 
 E. 스크립트 선언 지양
-Javascript를 사용하되 태그에 inline방식으로 사용하는 이벤트 속성 및 스크립트는 HTML 산출물에 선언하지
-않는다.(<head>태그 사이 또는 <body>태그 최하단에 선언할 수 있다)
+Javascript를 사용하되 태그에 inline방식으로 사용하는 이벤트 속성 및 스크립트는 HTML 산출물에 선언하지 않는다. <br>
+(&lt;head&gt;태그 사이 또는 &lt;body&gt;태그 최하단에 선언할 수 있다)
+
+* 잘못된 예
+<pre><code>&lt;input type="text" id="user_id" name="user_id" onfocus="this.className='focus'"&gt;</code></pre>
+
+* 올바른 예
+<pre><code>&lt;input type="text" id="user_id" name="user_id" class="focus"&gt;
+….
+&lt;script&gt;
+document.getElementById("user_id").addEventListener("focus",function(e) {
+  e.target.className = "focus";
+}, false);
+&lt;/script&gt;
+</code></pre>
