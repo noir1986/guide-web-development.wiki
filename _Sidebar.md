@@ -2,7 +2,7 @@
 ### _Basic
 * [시작하기](https://github.com/noir1986/guide-web-development/wiki/_Sidebar/_edit)
 * [코딩협약](https://github.com/noir1986/guide-web-development/wiki/_Sidebar/_edit)
-* [DTD](https://github.com/noir1986/guide-web-development/wiki/_Sidebar/_edit)
+* [DTD](https://github.com/noir1986/guide-web-development/wiki/DTD)
 ### _Advanced
 ### _Appendix
 ### _Tip&Tech
