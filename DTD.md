@@ -25,10 +25,21 @@ DOCTYPE이 정의되어 표준 모드로 동작하고 있을 때,
 에 아래의 META 태그를 추가하여 특정 랜더링 엔진을 사용하여 동작하도록 할 수 있다.
 DOCTYPE이 정의되어 있지 않다면 브라우저는 쿼크 모드로 동작하게 되며, 해당 태그는 무의미 하게 된다.
 <pre><code>
-<meta http-equiv="X-UA-Compatible" content="IE=5"/>
+<meta http-equiv="X-UA-Compatible" content="IE=5" />
 </code></pre>
 
-`<meta http-equiv="X-UA-Compatible" content="IE=7" />`
-`<meta http-equiv="X-UA-Compatible" content="IE=8" />`
-`<meta http-equiv="X-UA-Compatible" content="IE=Edge" />`
-`<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1" />`
+<pre><code>
+<meta http-equiv="X-UA-Compatible" content="IE=7" />
+</code></pre>
+
+<pre><code>
+<meta http-equiv="X-UA-Compatible" content="IE=8" />
+</code></pre>
+
+<pre><code>
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+</code></pre>
+
+<pre><code>
+<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1" />
+</code></pre>
