@@ -7,16 +7,16 @@ Document Type Declaration의 약자로 브라우저가 어떤 렌더링 모드�
 다시 말하면 각각의 DTD 별로 정의된 제약조건을 지키지 않는다면 HTML Validator에서는 오류로 검출되지만, 브라우저에서 표현될 때 렌더링 모드에 따른 차이점만 있을 뿐, 정상적으로 동작하게 된다.
 
 ## 브라우저 렌더링 모드
-### Quirks Mode
+### Quirks Mode (쿼크 모드)
 호환 모드로 기존에 비표준 방식으로 제작된 웹사이트들을 표현하기 위해 Netscape Navigator 4와 IE5의 비표준 동작들을 에뮬레이팅 하는 모드
 
-### Almost Standards Mode
+### Almost Standards Mode (호환 모드)
 유사 표준 모드로 표준 모드로 동작하나, 몇몇 호환모드를 지원하는 모드
 
-### Standards Mode
+### Standards Mode (표준 모드)
 표준 모드로 DOCTYPE 정보가 명확할 때 W3C나 IETF의 표준을 엄격히 준수하는 모드
 
-### Edge Mode
+### Edge Mode (최신 모드)
 에지 모드로 IE에서 최신 랜더링 모드를 지칭하는 말로 IE8부터 되입되어 가장 최신 모드를 사용하여 렌더링
 
 ## 표준 모드로 동작할 때 IE 에서의 문서 모드(랜더링 엔진) 변경 방법
