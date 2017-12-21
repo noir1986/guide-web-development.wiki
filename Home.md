@@ -13,7 +13,7 @@
 ### Notepad++
 무료 에디터 중 가장 알려진 오픈소스 에디터로 Syntax highlighting 등 기본적인 에디터 기능을 포함하며 FTP 를 포함한 여러가지 플러그인을 제공한다.
 >참고\
->공식 사이트 및 다운로드 : http://notepad-plus-plus.org
+>공식 사이트 및 다운로드 : http://notepad-plus-plus.org/
 
 ### Brackets
 Adobe에서 개발한 오픈소스 웹 에디터로 실시간 미리보기(크롬에서만 지원)을 지원하고, JS 편집 시 JSLint가 바로 적용되는 등 HTML, CSS, JS에 대해 다양하고 강력한 편집 기능을 제공한다.
