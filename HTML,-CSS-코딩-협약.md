@@ -14,6 +14,7 @@
 ## 목차
 * [용어](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#용어)
 * [들여쓰기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#들여쓰기)
+* [HTML 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#HTML-코드-작성-규칙)
 
 ## 용어
 ### 요소 (Element)
