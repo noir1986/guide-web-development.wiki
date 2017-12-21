@@ -26,26 +26,16 @@ DOCTYPE이 정의되어 표준 모드로 동작하고 있을 때,
 DOCTYPE이 정의되어 있지 않다면 브라우저는 쿼크 모드로 동작하게 되며, 해당 태그는 무의미 하게 된다.
 
 **쿼크 모드**로 동작
-<pre><code>
-<meta http-equiv="X-UA-Compatible" content="IE=5" />
-</code></pre>
+<pre><code>&lt;meta http-equiv="X-UA-Compatible" content="IE=5"&gt;</code></pre>
 
 IE7 **표준 모드**로 동작
-<pre><code>
-<meta http-equiv="X-UA-Compatible" content="IE=7" />
-</code></pre>
+<pre><code>&lt;meta http-equiv="X-UA-Compatible" content="IE=7"&gt;</code></pre>
 
 IE8 **표준 모드**로 동작
-<pre><code>
-<meta http-equiv="X-UA-Compatible" content="IE=8" />
-</code></pre>
+<pre><code>&lt;meta http-equiv="X-UA-Compatible" content="IE=8"&gt;</code></pre>
 
 가장 최신 **표준 모드**로 동작
-<pre><code>
-<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
-</code></pre>
+<pre><code>&lt;meta http-equiv="X-UA-Compatible" content="IE=Edge"&gt;</code></pre>
 
 IE에 Chrome Frame 플러그인이 설치되었다면 **Chrome Frame**을 사용하여 동작
-<pre><code>
-<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1" />
-</code></pre>
+<pre><code>&lt;meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1"&gt;</code></pre>
