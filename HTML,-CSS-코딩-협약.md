@@ -406,4 +406,4 @@ HTML의 개별 요소에 style 속성을 이용하여 스타일을 선언하는 
 
 ### 초기화
 
-
+https://cssminifier.com/
