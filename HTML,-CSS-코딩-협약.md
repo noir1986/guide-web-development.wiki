@@ -18,8 +18,15 @@
 
 ## 용어
 ### 요소 (Element)
+HTML 문서를 구성하는 요소를 의미한다. 일반적으로 시작 태그, 내용, 종료 태그로 구성된다.
+
 ### 속성 (Attribute)
+요소에 부여할 수 있는 특성을 의미한다. 기본값이 설정되어 있으나 애트리뷰트를 선언하여 다른 값으로
+설정할 수 있다.
+
 ### 선택자 (Selector)
+요소에 CSS 스타일을 적용하기 위한 패턴이다. 
+
 * 공통 선택자:  어떤 요소와도 일치함.
 <pre><code>*</code></pre>
 * 타입 선택자: 해당 요소와 일치함.
@@ -33,8 +40,15 @@
 * id 선택자: 해당 요소의 id 애트리뷰트값과 일치함.
 <pre><code>div.class</code></pre>
 ### 성질 (Property)
+요소에 부여할 CSS 스타일 특성을 의미한다. 기본값이 설정되어 있으나 속성을 선언하여 다른 값으로 설정할
+수 있다. 각 속성 단위는 세미콜론(;)으로 구분지어 선언한다.
+
 ### 값 (Value)
+속성에 부여하는 값을 의미한다.
+
 ### 약속어 
+이 문서에서 약속어는 객체, 이미지, 파일 및 폴더의 네이밍 시 의미를 일관되게 표현하기 위해 미리 지정해
+놓은 일종의 언어 규칙을 의미한다.
 
 ## 네이밍
 ### 일반 규칙
@@ -135,3 +149,51 @@ HTML 문서는 반드시 DTD를 선언한다.
 ### 인코딩 (Ecoding)
 
 ### 주석
+
+## CSS 코드 작성 규칙
+### 1. 기본 규칙
+**1.1 W3C Validation**<br>
+CSS는 사용 가능한 Hack과 CSS3 속성을 제외하고 W3C Validation을 통과해야 한다.
+
+**1.2 영문 소문자 사용**<br>
+모든 속성은 영문 소문자로만 작성한다.
+
+| 잘못된 예 | 올바른 예 |
+| ------------- |------------- |
+| .Class {Background-Color: #FFFFFF} | .class {background-color: #fff} | 
+
+**1.3 따옴표 사용 범위**<br>
+공백이 포함된 폰트명, 한글 폰트명, 문자열 데이터 타입, filter 속성의 파라미터값은 작은따옴표(' ')로 감싸며,
+@charset 선언 시에는 속성 값을 큰따옴표(" ")로 감싼다. 그 외의 경우에는 따옴표를 사용하지 않는다. filter
+속성의 파라미터값에 따옴표를 사용하는 것은 선택사항이다.
+url 데이터 타입에는 작은 따옴표를 사용하지 않는다.
+
+* 잘못된 예
+<pre><code>charset "utf-8";
+.class {
+  font-family: 돋움; 
+  filter:progid: DXImageTransform.Microsoft.AlphaImageLoader(src="fill.png", sizingMethod="scale"); 
+  background: url('bg.gif') no-repeat; 
+  content: "Chapter"
+}
+</code></pre>
+
+* 올바른 예
+<pre><code>charset "utf-8";
+.class {
+  font-family: '돋움'; 
+  filter:progid: DXImageTransform.Microsoft.AlphaImageLoader(src='fill.png', zingMethod='scale'); 
+  background: url(bg.gif) no-repeat; 
+  content: 'Chapter:'
+}
+</code></pre>
+
+**1.4 마지막 세미콜론 사용 지양**<br>
+마지막 속성의 세미콜론(;)은 삭제한다.
+
+* 잘못된 예
+<pre><code>.class {width: 100px; height: 100px;}</code></pre>
+
+* 올바른 예
+<pre><code>.class {width: 100px; height: 100px}</code></pre>
+
