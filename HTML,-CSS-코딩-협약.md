@@ -200,23 +200,83 @@ url 데이터 타입에는 작은 따옴표를 사용하지 않는다.
 ### 2. 들여쓰기 <code>CSS</code>
 CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호”{}”가 중첩되는 경우 예외로 한다
 
+* 잘못된 예
+<pre><code></code>#content{border:1px solid #000}
+  #content .class{color:#000}
+
+@media all and (minwidth:480px){.vod_wrp2{height:278px}}
+</pre>
+
+* 올바른 예
+<pre><code>#content{border:1px solid #000}
+#content .class{color:#000}
+
+@media all and (min-width:480px){
+  .vod_wrp2{height:278px}
+}
+</code></pre>
+
 ### 3. 공백 <code>CSS</code> 
 쉼표로 구분되는 선택자 간 공백, 속성 간 공백 및 속성 값 사이 공백, 중괄호 좌, 우 공백은 제거한다.
 
 * 잘못된 예
-<pre><code>.class { width: 100px; height: 100px }</code></pre>
+<pre><code>a:hover, a:active, a:focus { text-decoration:none; color:#000 }</code></pre>
 
 * 올바른 예
-<pre><code>.class{width:100px;height:100px}</code></pre>
+<pre><code>a:hover,a:active,a:focus{text-decoration:none;color:#000}</code></pre>
 
-### 4 빈줄 <code>CSS</code>
+### 4. 빈줄 (Line Break)<code>CSS</code>
 의미 있는 객체를 구분하기 위하여 코드 그룹 간 1줄씩 빈 줄을 넣을 수 있다. 단, 빈 줄의 간격은 1줄을
 초과하지 않게 한다.
 
-### 4. 줄바꿈 <code>CSS</code>
-속성, 속성 값 사이 줄 바꿈은 허용하지 않는다.단, 선택자와 중괄호”{}”가 중첩되는 경우 예외
+* 잘못된 예
+<pre><code>/* 그룹 1 */
+.class1{border:1px solid #000}
+.class1 img{border:1px solid #000}
+빈 줄
+빈 줄
+/* 그룹 2 */
+.class2{border:1px solid #eee}
+.class2 img{border:1px solid #eee}
+</code></pre>
 
-### 5. 인코딩 <code>CSS</code>
+* 올바른 예
+<pre><code>/* 그룹 1 */
+.class1{border:1px solid #000}
+.class1 img{border:1px solid #000}
+빈 줄
+/* 그룹 2 */
+.class2{border:1px solid #eee}
+.class2 img{border:1px solid #eee}
+</code></pre>
+
+### 5. 줄바꿈 <code>CSS</code>
+속성, 속성 값 사이 줄 바꿈은 허용하지 않는다. 단, 선택자와 중괄호”{}”가 중첩되는 경우 예외로 한다.
+
+* 잘못된 예
+<pre><code>.class1,
+.class2,
+.class3{
+  width:
+    100px;
+  color:
+    #000
+}
+
+@media print{#header{display:none}}</code></pre>
+
+* 올바른 예
+<pre><code>.class1,.class2,.class3{width:100px;color:#000}
+
+.class1,
+.class2,
+.class3{width:100px;color:#000}
+
+@media print{
+  #header{display:none}
+}</code></pre>
+
+### 6. 인코딩 (Encoding)<code>CSS</code>
 폰트 이름이 영문이 아닐 때 이를 브라우저에서 바르게 표현하고, HTML에서 불러온 스타일을 제대로
 렌더링하려면 반드시 CSS 인코딩을 선언해야 한다. 
 
