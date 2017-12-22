@@ -375,3 +375,35 @@ background-position, background-size, background-attachment, background-origin, 
 
 * 올바른 예
 <pre><code>font-family:'돋움',dotum</code></pre>
+
+### z-index
+
+### 미디어 타입
+
+### 핵 (Hack)
+
+### CSS 선언 타입
+CSS 선언 타입은 크게 세 가지로 분류하며, 용도에 맞게 사용한다.
+
+**1. 익스터널 타입 (External Type)**<br>
+CSS를 선언하는 가장 기본적인 방식으로, CSS 파일이 별도로 존재하는 형태이다. link 요소를 통해 HTML과
+CSS 파일을 연결한다. 작성 예는 다음과 같다.
+
+**2. 인터널 타입 (Internal Type)**<br>
+HTML 파일의 head 안에 스타일을 선언하는 방식으로, 단발성 페이지의 CSS 분량이 작을 경우 사용한다.
+작성 예는 다음과 같다.
+
+**3. 인라인 타입 (Inline Type)**<br>
+HTML의 개별 요소에 style 속성을 이용하여 스타일을 선언하는 방식으로, 속성 값이 동적으로 변경되어야
+하는 경우 사용한다. 속성 값에 사용되는 %와 같은 특수기호는 Character entity references로 변환하지
+않는다. 작성 예는 다음과 같다.
+
+### 주석
+
+**기본 형식**<br>
+**작성자 정보 형식**<br>
+**의미 있는 그룹 영역의 형식**<br>
+
+### 초기화
+
+
