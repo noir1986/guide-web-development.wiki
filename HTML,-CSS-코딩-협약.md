@@ -344,9 +344,34 @@ CSS 최적화를 위해 다음과 같이 속성 값을 축약한다.
 | 축약 전 | 축약 후 | 설명 |
 | :------------- |:------------- |:------------- |
 | #555555 | #555 | 16 진수 컬러 코드값 | 
-| background--position:left center | background-position:0 | 위치값 | 
+| background--position:left center<br>background--position:right bottom | background-position:0<br>background-position:100% | 위치값 | 
 | top:0px | top:0 | 0값 | 
 | padding:20px 20px 20px 20px<br>margin:0 auto 0 auto | padding:20px<br>margin:0 auto | 동일한 속성 값 | 
 
-
 **8.3. 약식 속성 사용 범위** <code>CSS</code><br>
+border 와 background 는 약식 속성을 우선적으로 사용하며, font 약식 속성은 사용하지 않는다.
+
+* border
+속성 값은 border-width, border-style, border-color 순서로 선언한다
+
+* background
+속성 값은 background-color, background-image, background-repeat, background-position,
+background-size, background-attachment, background-origin, background-clip 순서로 선언한다.
+배경 스타일 속성을 초기 선언할 때는 반드시 background 단일 속성을 사용하며, 이후 배경의 부분적인
+속성이 변경될 경우 background 관련 속성(background-color, background-image, background-repeat,
+background-position, background-size, background-attachment, background-origin, backgroundclip)을
+선언한다.
+
+* font
+폰트 스타일은 약식 속성으로 선언하면, font-weight:bold는 상속되지 않고 font 속성의 디폴트값인 font-weight:normal로
+변경되기 때문에 불필요한 속성 값을 선언해야 하는 문제가 발생하므로 약식 속성 선언하지 않는다.
+
+**8.4. 한글 폰트 선언** <code>CSS</code><br>
+영문폰트만 선언할 경우 특정 브라우저에서 폰트를 올바르게 출력하지 못하는 경우가 있으므로 한글 폰트
+선언 시 한글, 영문 폰트를 모두 선언한다.
+
+* 잘못된 예
+<pre><code>font-family:'돋움'</code></pre>
+
+* 올바른 예
+<pre><code>font-family:'돋움',dotum</code></pre>
