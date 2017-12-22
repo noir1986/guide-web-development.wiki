@@ -285,4 +285,40 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
 > HTML과 동일한 인코딩을 문서 첫 줄에 공백 없이 선언한다. 
 > 파일을 저장할 때는 반드시 선언한 인코딩과 동일한 인코딩을 선택한다.
 
+### 7. 선택자 (Selector) <code>CSS</code>
+**7.1. 공통 선택자 사용 지양** <code>CSS</code><br>
+최 상위 공통 선택자 '*'는 웹 페이지의 성능을 떨어뜨리고, Internet Explorer에서는 주석까지 영향을 받을 수 있으므로 사용하지 않는다.
+
+**7.2. id 선택자 범위** <code>CSS</code><br>
+id 선택자는 2.2 id 및 class 네이밍 규칙에서 정의한 레이아웃(wrap, header, container, content, footer)에만 사용한다.
+
+**7.3. 다중선택자 사용** <code>CSS</code><br>
+대응 범위에 인터넷 익스플로러 6.0 브라우저 환경이 포함 될 경우 다중선택자 오류가 발생하므로 id와 class, class와 class 간의 다중선택자를 사용하지 않는다.
+
+* 잘못된 예
+<pre><code>.class{width:980px}
+.class.bg{background:yellow}
+.class.bg_v1{background:green}</code></pre>
+
+* 올바른 예
+<pre><code>.class{width:980px}
+.bg{background:yellow}
+.bg_v1{background:green}</code></pre>
+
+>참고<br>
+>다중선택자란 두 선택자의 조합에 의해 속성이 부여되는 경우를 의미한다.<br>
+>아래 예에서 background:yellow 속성은 .class와 .bg가 동시에 선언될 때만 의미가 있으며,<br>
+>background:green 속성은 .class와 .bg_v1이 동시에 선언될 때만 의미가 있다.<br>
+>인터넷 익스플로러 6.0에서는 id와 class 간 다중선택자를 사용할 경우 두 번째 선언된 다중선<br>
+>택자를 무시하는 버그가 있으며, class와 class 간의 다중선택자를 잘못 해석하는 버그가 있다.<br>
+>이와 같은 버그를 방지하기 위해 다중선택자를 사용하지 않도록 한다.
+
+<pre><code><style>
+.class{width:980px}
+.bg{background:yellow}
+.bg_v1{background:green}
+</style>
+
+&lt;p class="class bg"&gt;다중선택자&lt;/p&gt;
+&lt;p class="class bg_v1"&gt;다중선택자&lt;/p&gt;</code></pre>
 
