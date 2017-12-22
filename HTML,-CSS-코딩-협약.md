@@ -323,7 +323,7 @@ id 선택자는 2.2 id 및 class 네이밍 규칙에서 정의한 레이아웃(w
 &lt;p class="class bg_v1"&gt;다중선택자&lt;/p&gt;</code></pre>
 
 ### 8. 성질 (property)<code>CSS</code><br>
-**성질 선언 순서** <code>CSS</code><br>
+**8.1. 성질 선언 순서** <code>CSS</code><br>
 성질을 선언할 때는 그 쓰임새가 레이아웃과 관련이 큰 것에서 시작하여 레이아웃과 무관한 것 순서로
 선언한다.
 
@@ -338,7 +338,7 @@ id 선택자는 2.2 id 및 class 네이밍 규칙에서 정의한 레이아웃(w
 > 속성 선언 순서 기준: 1: 레이아웃, 2: BOX, 3: 배경, 4: 폰트, 5: 기타 순으로 선언한다.<br>
 > 밴더속성과 핵속성은 해당 속성 뒤에 선언한다. 
 
-**속성 값 축약** <code>CSS</code><br>
+**8.2. 속성 값 축약** <code>CSS</code><br>
 CSS 최적화를 위해 다음과 같이 속성 값을 축약한다.
 
 | 축약 전 | 축약 후 | 설명 |
@@ -349,3 +349,4 @@ CSS 최적화를 위해 다음과 같이 속성 값을 축약한다.
 | padding:20px 20px 20px 20px<br>margin:0 auto 0 auto | padding:20px<br>margin:0 auto | 동일한 속성 값 | 
 
 
+**8.3. 약식 속성 사용 범위** <code>CSS</code><br>
