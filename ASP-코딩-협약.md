@@ -1,5 +1,10 @@
 # **Coding Convention** <br>for Markup Languages (ASP)
 
+일반
+<!--#include file="C:\Program Files\Common Files\System\ado\adovbs.inc" -->
+<!--METADATA TYPE= "typelib" NAME= "ADODB Type Library" FILE="C:\Program Files\Common Files\SYSTEM\ADO\msado15.dll" -->
+<!--METADATA TYPE="typelib" NAME="ADODB Type Library UUID= "00000205-0000-0010-8000-00AA006D2EA4" -->
+
 Option Explicit를 사용한다. 
 선언되지 않은 변수는 에러를 발생한다. 선언되지 않은 로컬 변수는 선언된 변수보다 2배 정도 속도가 느리다. 이 옵션을 On함으로써 속도 뿐만 아니라 코드상에서 Mis-Spelling으로 인한 에러를 쉽게 발견할 수도 있다.
 
