@@ -152,6 +152,20 @@ HTML 문서는 반드시 DTD를 선언한다.
 
 ### 주석 <code>HTML</code>
 
+### 속성 (Attribute) <code>HTML</code>
+**8.1. 속성 선언 순서** <code>HTML</code><br>
+특정 요소에 class, style을 선언할 때는 선언 순서를 준수한다. 다음과 같이 class와 style은 제일 뒷부분에
+선언한다.
+
+| 순서 | 의미 | 대표되는 속성 |
+| :------------- |:------------- |:------------- |
+| 1 | 일반  | type | 
+| 3 | 값 | value, src, alt, href, title, for | 
+| 4 | 데이터 | data-* | 
+| 5 | 선택자 | name, id, class | 
+| 5 | css | style | 
+| 6 | 이벤트 | onclick, onchange, onmouseover, onmouseout... | 
+
 ### 초기파일 <code>HTML</code>
 
 * 웹사이트
@@ -163,11 +177,11 @@ HTML 문서는 반드시 DTD를 선언한다.
 <link rel="stylesheet" type="text/css" href="sevice_name.css">
 </head>
 <body>
-<div id="wrap">
-<!-- u_skip -->
-<div id="u_skip">
-</div>
-<!-- //u_skip -->
+  <div id="wrap">
+  <!-- u_skip -->
+  <div id="u_skip">
+  </div>
+  <!-- //u_skip -->
   <!-- header -->
   <div id="header">
   </div>
