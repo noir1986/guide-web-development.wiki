@@ -1,4 +1,4 @@
-## DTD
+## 문서 형식 정의(Document Type Definition, DTD)
 HTML 문서의 최상단에 작성하는 DTD의 정의와 종류에 대해 설명한다.\
 Document Type Declaration의 약자로 브라우저가 어떤 렌더링 모드로 동작할지 결정하게 되는 기준이다.\
 문서 안에 작성된 markup language가 어떤 종류의 표준을 따르고 있는지 브라우저에게 알려주는 역할을 한다.\
