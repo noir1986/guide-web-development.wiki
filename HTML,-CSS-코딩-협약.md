@@ -150,7 +150,76 @@ HTML 문서는 반드시 DTD를 선언한다.
 
 ### 인코딩 (Ecoding)
 
-### 주석
+### 주석 <code>HTML</code>
+
+### 초기파일 <code>HTML</code>
+
+* 웹사이트
+```<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>메뉴 : 브랜드명 서비스</title>
+<link rel="stylesheet" type="text/css" href="sevice_name.css">
+</head>
+<body>
+<div id="wrap">
+<!-- u_skip -->
+<div id="u_skip">
+</div>
+<!-- //u_skip -->
+  <!-- header -->
+  <div id="header">
+  </div>
+  <!-- //header -->
+  <!-- container -->
+  <div id="container">
+  <!-- content -->
+  <div id="content">
+  </div>
+  <!-- //content -->
+  </div>
+  <!-- //container -->
+  <!-- footer -->
+  <div id="footer">
+  </div>
+  <!-- //footer -->
+</div>
+</body>
+</html>
+```
+
+* 모바일 웹사이트
+```<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="..">
+<title>상단: 헤더명</title>
+<link rel="stylesheet" type="text/css" href="css/..">
+</head>
+<body class="..">
+  <!-- u_skip -->
+  <div id="u_skip" >
+  </div>
+  <!-- //u_skip -->
+  <!-- header -->
+  <header role="banner">
+  </header>
+  <!-- //header -->
+  <hr />
+  <!-- content -->
+  <div id="content" role="main">
+  </div>
+  <!-- //content -->
+  <hr />
+  <!-- footer -->
+  <div id="footer" role="contentinfo">
+  </div>
+  <!-- //footer -->
+</body>
+</html>
+```
 
 ## CSS 코드 작성 규칙
 ### 1. 기본 규칙 <code>CSS</code>
