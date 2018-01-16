@@ -1,6 +1,7 @@
 # **Coding Convention** <br> for Markup Languages (HTML/CSS)
 마크업 개발은 프런트-엔드 페이지의 기본 골격을 형성하기 때문에 디자인, 브라우저, 스크립트, 성능, 접근성
-등과 긴밀한 관계가 있다. 즉, 마크업 개발을 잘 해야 모든 브라우저에서 콘텐츠를 손실 없이, 빠르고 쉽게
+등과 긴밀한 관계가 있다. 
+즉, 마크업 개발을 잘 해야 모든 브라우저에서 콘텐츠를 손실 없이, 빠르고 쉽게
 사용자에게 전달할 수 있다. 코딩 컨벤션은 이러한 조건을 만족시키기 위해 마크업 개발자가 지켜야 할
 표준을 제시한다.
 또한, 유지보수에 투자되는 비용을 최소화하기 위해 통일된 코드 작성법을 제시한다. 코드를 최초로 작성한
@@ -12,10 +13,10 @@
 선택하느냐가 중요한 것이 아니라, 통일된 기준으로 소스 코드를 작성하는 것이 중요하다.
 
 ## 목차
-* [용어](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#용어)
-* [네이밍](https://github.com/noir1986/guide-web-development/wiki/HTML%2C-CSS-%EC%BD%94%EB%94%A9%ED%98%91%EC%95%BD/_edit#2-%EB%84%A4%EC%9D%B4%EB%B0%8D)
-* [HTML 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#html-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99)
-* [CSS 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#css-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99)
+* [1. 용어](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#용어)
+* [2. 네이밍](https://github.com/noir1986/guide-web-development/wiki/HTML%2C-CSS-%EC%BD%94%EB%94%A9%ED%98%91%EC%95%BD/_edit#2-%EB%84%A4%EC%9D%B4%EB%B0%8D)
+* [3. HTML 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#html-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99)
+* [4. CSS 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#css-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99)
 
 
 ## 1. 용어
