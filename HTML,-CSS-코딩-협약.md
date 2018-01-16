@@ -116,8 +116,20 @@ id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음�
 | btn-submit | btn-submit-i2<br>btn-submit-i2 | btn-submit-i2 | 독립 확장 |
 
 ### 2.5 파일 및 폴더 규칙 <code>File</code>
-
+같은 분류의 이미지가 두 개 이상이면 파일 이름 마지막에 숫자를 추가하여 구분한다.
+ 
 ### 2.6 이미지 규칙 <code>File</code>
+* 같은 분류의 이미지가 두 개 이상이면 파일 이름 마지막에 숫자를 추가하여 구분한다.
+* 이미지 이름은 이미지 확장자와 관계 없이 순차적으로 적용한다. 예) bu_dot1.gif, bu_dot2.jpg, bu_dot3.png
+* 임시 이미지는 tmp_를 조합한다. 예) tmp_
+* 이미지 이름은 '형태_의미_상태' 순서로 조합한다. 
+
+| 잘못된 예 | 올바른 예 | 설명 |
+| ------------- | ------------- | ------------- |
+| on_notice_tab1.png | tab_notice1_on.png | 형태_의미_상태 순으로 조합한다. |
+| bpe.png | btn_postscript_edit.png | 임의로 축약하지 않는다. |
+| bg_Main.png | bg_main.png | 영문 소문자만 사용한다. |
+| 1ico_new.png | ico_new.png | 영문 소문자만 사용한다. |
 
 ## 들여쓰기
 절대 space와 tab을 섞어서 사용하지 않는다.
