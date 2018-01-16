@@ -67,10 +67,10 @@ id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음�
 
 | 잘못된 예| 올바른 예 |
 | ------------- |------------- |
-| Btn      | btn |
-| 2Btn      | btn2      |
-| _btn  | btn     |
-| btn_ | btn     |
+| Btn | btn |
+| 2Btn | btn2 |
+| _btn  | btn |
+| btn_ | btn |
 
 ### 2.3 영문 소문자, 숫자, 하이픈(-) 조합
 * 영문 소문자, 숫자, 하이픈(-) 만 사용할 수 있다.
@@ -82,16 +82,42 @@ id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음�
 | section | sectionList | section-list | 
 | number | - | no1, no2, no3 | 
 
-### 2.4 약속어
+### 2.4 id, class 규칙 <code>HTML</code> <code>CSS</code> 
 약속어는 레이아웃 약속어, 객체 약속어, 이미지 약속어
 
-| 형태 | 기본형 | 응용형| 범위 |
-| ------------- | ------------- |------------- | ------------- |
-| 예약어 | wrap | wrap-main | 페이지 전체 영역 | 
-| 예약어 | header | header-top | 머리글 영역 | 
-| 예약어 | container | container-main | 본문 영역 | 
-| 예약어 | contents | contents-news | 주요 콘텐츠 영역 | 
-| 예약어 | footer | footer-top | 바닥글 영역 | 
+**레이아웃**
+
+| 기본형 | 응용형| 설명 |
+| ------------- | ------------- | ------------- |
+| wrap | wrap | 페이지 전체 영역 | 
+| header | header | 머리글 영역 | 
+| container | container | 본문 영역 | 
+| contents | contents | 주요 콘텐츠 영역 | 
+| footer | footer | 꼬리글 영역 | 
+
+**용도**
+
+| 기본형 | 응용형| 설명 |
+| ------------- | ------------- | ------------- |
+| 약속어 | pop | pop-close | 팝업 | 
+| 약속어 | btn | btn-edit | 버튼 | 
+| 약속어 | ico | ico-new | 아이콘 | 
+| 약속어 | bul | bul-list | 바닥글 영역 | 
+| 약속어 | nav | nav-left | 네비게이션 | 
+
+**class 확장**
+
+* 종속 확장: 기본형 class에 종속되어 여백, 색깔, 행간 등의 몇 가지 속성을 부여하고자 할 때 사용하는 class.
+* 독립 확장: 기본형 class의 변형이 타입으로 분류할 만큼 클 경우 사용하는 class.
+
+| 기본형 | 확장형 | 응용형| 설명 |
+| ------------- | ------------- | ------------- | ------------- |
+| btn-submit | btn-submit-d1<br>btn-submit-d2 | btn-submit btn-submit-d1 | 종속 확장 |
+| btn-submit | btn-submit-i2<br>btn-submit-i2 | btn-submit-i2 | 독립 확장 |
+
+### 2.5 파일 및 폴더 규칙 <code>File</code>
+
+### 2.6 이미지 규칙 <code>File</code>
 
 ## 들여쓰기
 절대 space와 tab을 섞어서 사용하지 않는다.
