@@ -116,9 +116,20 @@ id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음�
 | btn-submit | btn-submit-i2<br>btn-submit-i2 | btn-submit-i2 | 독립 확장 |
 
 ### 2.5 파일 및 폴더 규칙 <code>File</code>
-같은 분류의 이미지가 두 개 이상이면 파일 이름 마지막에 숫자를 추가하여 구분한다.
- 
+* 파일 이름은 '형태_서비스명' 순서로 조합한다. (일반적이라면 서비스명만 사용한다.) 
+
+| 분류 | 예제 | 설명 |
+| ------------- | ------------- | ------------- |
+| HTML | order.html | 서비스 파일. |
+| HTML | pop_event.html | 팝업 파일. |
+| HTML | ifr_news.html | iframe 파일. |
+| HTML | inc_header.html | include 파일. |
+| HTML | tmp_test.html | 임시 파일. |
+| CSS | member.css | 서비스 파일. |
+| CSS | common.min.css | 압축 파일 |
+
 ### 2.6 이미지 규칙 <code>File</code>
+* 언더바(_) 조합
 * 같은 분류의 이미지가 두 개 이상이면 파일 이름 마지막에 숫자를 추가하여 구분한다.
 * 이미지 이름은 이미지 확장자와 관계 없이 순차적으로 적용한다. 예) bu_dot1.gif, bu_dot2.jpg, bu_dot3.png
 * 임시 이미지는 tmp_를 조합한다. 예) tmp_
