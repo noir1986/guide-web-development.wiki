@@ -116,16 +116,16 @@ id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음�
 | btn-submit | btn-submit-i2<br>btn-submit-i2 | btn-submit-i2 | 독립 확장 |
 
 ### 2.5 파일 및 폴더 규칙 <code>File</code>
-* 파일 이름은 '형태_서비스명' 순서로 조합한다. (일반적이라면 서비스명만 사용한다.) 
+* 파일 이름은 '형태_서비스명_의미_상태' 순서로 조합한다. (경우에 따라 서비스명을 제외하고 생략 할 수 있다.) 
 
 | 분류 | 예제 | 설명 |
 | ------------- | ------------- | ------------- |
-| HTML | order.html | 서비스 파일. |
-| HTML | pop_event.html | 팝업 파일. |
+| HTML | order.html<br>order_list.html<br>order_reply_list.html | 서비스 파일. |
+| HTML | pop_event.html<br>pop_event_list.html | 팝업 파일. |
 | HTML | ifr_news.html | iframe 파일. |
 | HTML | inc_header.html | include 파일. |
 | HTML | tmp_test.html | 임시 파일. |
-| CSS | member.css | 서비스 파일. |
+| CSS | member.css<br>member.join.css | 서비스 파일. |
 | CSS | common.min.css | 압축 파일 |
 
 ### 2.6 이미지 규칙 <code>File</code>
@@ -148,20 +148,20 @@ id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음�
 이는 프로젝트의 성격에 따라 선택이 가능한 부분이며, space를 사용할 경우 2문자 또는 4문자를 사용한다.
 들여쓰기에 대한 규칙이 합의되면 편집기의 들여쓰기 설정을 규칙대로 설정 해놓고 사용할 것을 권장한다.
 
-## HTML 코드 작성 규칙
+## 3. HTML 코드 작성 규칙
 HTML 코드의 기본 작성 규칙과 들여쓰기, 빈 줄 사용, DTD 및 인코딩 선언, 주석 표기 규칙을 설명한다.
 
-### 기본 규칙
+### 3.1 기본 규칙
 HTML 코드를 작성할 때 다음과 같은 기본 규칙을 준수한다.
 
-**1. W3C Validation**
+**3.1.1 W3C Validation**
 
 HTML은 해당 DTD의 명세에 맞게 작성하며, W3C validation을 통과해야 한다. 단, HTML5 DTD 선언 시
 다음 오류 내용은 허용한다.
 
-• <iframe>의 frameborder, marginwidth, marginheight, scrolling 애트리뷰트
+• <iframe>의 frameborder, marginwidth, marginheight, scrolling 속성
 
-**2. 영문 소문자 사용**
+**3.1.2 영문 소문자 사용**
 
 DTD를 제외한 모든 요소와 애트리뷰트는 소문자로 작성한다.
 
@@ -170,11 +170,11 @@ DTD를 제외한 모든 요소와 애트리뷰트는 소문자로 작성한다.
 | &lt;SPAN Class="desc"&gt;간단한 설명&lt;/SPAN&gt; | &lt;span class="desc"&gt;간단한 설명&lt;/span&gt; | 
 | &lt;IMG SRC="/IMG/THUMB.jpg" alt="섬네일"&gt; | &lt;img src="/img/thumb.jpg" alt="섬네일"&gt; | 
 
-**3. 속성 값 표기**
+**3.1.3 속성 값 표기**
 
 애트리뷰트값은 큰따옴표(" ")로 묶는다
 
-**4. 문자 엔티티 참조 (Character Entity References) 사용**
+**3.1.4 문자 엔티티 참조 (Character Entity References) 사용**
 
 특수 기호는 문자 엔티티 참조를 사용하여 코드로 변환한다. 자세한 사항은 아래 경로에서 확인할 수 있다.
 단, 아포스트로피(‘)는 &#39;로 선언한다.
@@ -184,7 +184,7 @@ DTD를 제외한 모든 요소와 애트리뷰트는 소문자로 작성한다.
 >특수기호를 Character entity references로 변환하지 않으면, 브라우저가 이를 시작/종료 요소나 애트리뷰트로 잘못 해석할 수 있다.<br>
 >자동으로 생성되는 링크의 경로나 이미지의 alt값에도 Character Entity References가 바르게 적용되도록 한다.
 
-**5. Javascript 선언 지양**
+**3.1.5 Javascript 선언 지양**
 
 Javascript를 사용하되 태그에 inline방식으로 사용하는 이벤트 속성 및 스크립트는 HTML 산출물에 선언하지 않는다. <br>
 (&lt;head&gt;태그 사이 또는 &lt;body&gt;태그 최하단에 선언할 수 있다)
