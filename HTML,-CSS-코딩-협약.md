@@ -13,20 +13,21 @@
 
 ## 목차
 * [용어](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#용어)
+* [네이밍](https://github.com/noir1986/guide-web-development/wiki/HTML%2C-CSS-%EC%BD%94%EB%94%A9%ED%98%91%EC%95%BD/_edit#2-%EB%84%A4%EC%9D%B4%EB%B0%8D)
 * [들여쓰기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#들여쓰기)
 * [HTML 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#html-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99)
 * [CSS 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#css-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99)
 
 
-## 용어
-### 요소 (Element)
+## 1. 용어
+### 1.1 요소 (Element) <code>HTML</code> <code>CSS</code>
 HTML 문서를 구성하는 요소를 의미한다. 일반적으로 시작 태그, 내용, 종료 태그로 구성된다.
 
-### 속성 (Attribute)
+### 1.2 속성 (Attribute) <code>HTML</code> <code>CSS</code>
 요소에 부여할 수 있는 특성을 의미한다. 기본값이 설정되어 있으나 애트리뷰트를 선언하여 다른 값으로
 설정할 수 있다.
 
-### 선택자 (Selector)
+### 1.3 선택자 (Selector) <code>HTML</code> <code>CSS</code>
 요소에 CSS 스타일을 적용하기 위한 패턴이다. 
 
 * 공통 선택자:  어떤 요소와도 일치함.
@@ -40,22 +41,27 @@ HTML 문서를 구성하는 요소를 의미한다. 일반적으로 시작 태�
 * class 선택자: 해당 요소의 class 애트리뷰트값과 일치함.
 <pre><code>div.class</code></pre>
 * id 선택자: 해당 요소의 id 애트리뷰트값과 일치함.
-<pre><code>div.class</code></pre>
-### 성질 (Property)
+<pre><code>div#id</code></pre>
+
+### 1.4 성질 (Property) <code>CSS</code>
 요소에 부여할 CSS 스타일 특성을 의미한다. 기본값이 설정되어 있으나 속성을 선언하여 다른 값으로 설정할
 수 있다. 각 속성 단위는 세미콜론(;)으로 구분지어 선언한다.
 
-### 값 (Value)
+### 1.5 값 (Value) <code>HTML</code> <code>CSS</code>
 속성에 부여하는 값을 의미한다.
 
-### 약속어 
+### 1.6 약속어 <code>HTML</code> <code>CSS</code> 
 이 문서에서 약속어는 객체, 이미지, 파일 및 폴더의 네이밍 시 의미를 일관되게 표현하기 위해 미리 지정해
 놓은 일종의 언어 규칙을 의미한다.
 
-## 네이밍
-### 일반 규칙
+## 2. 네이밍
+id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음과 같은 기본 네이밍 규칙을 준수한다.
+
+### 2.1 일반 규칙
 이름은 영문 소문자, 숫자, 하이픈(-)로 작성한다.
-### 시작 이름
+특수한 경우를 제외하고 CSS만 적용 하기 위한 id 사용은 지양 한다. 
+
+### 2.2 시작 이름
 이름은 영문 소문자로만 시작할 수 있다.
 단, CSS 주석문은 영문 대문자를 허용한다. (예: /* BBK DEV PJH 171221 */)
 
