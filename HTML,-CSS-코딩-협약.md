@@ -219,7 +219,7 @@ document.getElementById("user_id").addEventListener("focus",function(e) {
 
 HTML 문서는 반드시 DTD를 선언한다.
 
-| 잘못된 예 | 올바른 예 | 설명 |
+| 사용 예 | 구분 | DTD |
 | ------------- | ------------- | ------------- |
 | ```<!DOCTYPE html>``` | 기본 | HTML5 |
 | ```<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">``` | 기타 | HTML 4.01 Transitional |
