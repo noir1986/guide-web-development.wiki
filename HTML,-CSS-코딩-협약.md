@@ -348,7 +348,7 @@ HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식�
 </html>
 ```
 
-## CSS 코드 작성 규칙
+## 4. CSS 코드 작성 규칙
 ### 1. 기본 규칙 <code>CSS</code>
 **1.1 W3C Validation** <code>CSS</code><br>
 CSS는 사용 가능한 Hack과 CSS3 속성을 제외하고 W3C Validation을 통과해야 한다.
