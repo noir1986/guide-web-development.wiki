@@ -198,11 +198,35 @@ document.getElementById("user_id").addEventListener("focus",function(e) {
 의미 있는 객체를 구분하기 위하여 코드 그룹 간 1줄씩 빈 줄을 만드는 것은 허용한다. 
 빈 줄의 간격은 1줄을 초과하지 않는다.
 
+* 잘못된 예
+```
+<div>내용</div>
+
+
+<div>내용2</div>
+```
+
+* 올바른 예
+```
+<div>내용</div>
+
+<div>내용2</div>
+```
+
 ### 3.4 문서 형식 정의 (Document Type Definition, DTD)
 
-**1. 선언**
+**3.4.1 선언**
 
 HTML 문서는 반드시 DTD를 선언한다.
+
+| 잘못된 예 | 올바른 예 | 설명 |
+| ------------- | ------------- | ------------- |
+| ```<!DOCTYPE html>``` | 기본 | HTML5 |
+| ```<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">``` | 기타 | HTML 4.01 Transitional |
+| ```<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">``` | 기타  | XHTML 1.0 Transitional |
+| ```<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">``` | 기타  | Quirks Mode |
+
+> 선언한 DTD 앞에 다른 문자가 오는 경우 표준 문법으로 마크업하더라도 브라우저에서 Quirks Mode로 인식되어 올바르게 해석되지 않는다.
 
 ### 인코딩 (Ecoding)
 
