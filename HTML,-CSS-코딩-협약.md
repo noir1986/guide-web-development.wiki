@@ -219,22 +219,42 @@ document.getElementById("user_id").addEventListener("focus",function(e) {
 
 HTML 문서는 반드시 DTD를 선언한다.
 
-| 사용 예 | 구분 | DTD |
-| ------------- | ------------- | ------------- |
-| ```<!DOCTYPE html>``` | 기본 | HTML5 |
-| ```<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">``` | 기타 | HTML 4.01 Transitional |
-| ```<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">``` | 기타  | XHTML 1.0 Transitional |
-| ```<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">``` | 기타  | Quirks Mode |
+* HTML5 (기본)
+```
+<!DOCTYPE html>
+```
+
+* HTML 4.01 Transitional
+```
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+```
+
+* XHTML 1.0 Transitional
+```
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+```
+
+* Quirks Mode
+```
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+```
 
 > 선언한 DTD 앞에 다른 문자가 오는 경우 표준 문법으로 마크업하더라도 브라우저에서 Quirks Mode로 인식되어 올바르게 해석되지 않는다.
 
 ### 3.5 인코딩 (Ecoding)
 HTML 문서는 반드시 인코딩 정보를 선언한다. 인코딩 설정은 DB의 인코딩 방식과도 관련이 있으므로 반드시 담당 개발자와 협의하여 정해야 한다.
 
-| 사용 예 | 구분 | DTD |
-| ------------- | ------------- | ------------- |
-| ```<meta charset="utf-8">``` | 기본 | HTML5 |
-| ```<meta http-equiv="Content-Type" content="text/html;charset=utf-8">``` | 기타 | HTML4.01 DTD |
+* HTML5 (기본)
+
+```
+<meta charset="utf-8">
+```
+
+* HTML 4.01 Transitional, XHTML 1.0 Transitional
+
+```
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+```
 
 > utf-8은 다국어 지원이 가능하며, euc-kr보다 표현 가능한 한글(고어, 음절 등)이 더 많다.
 > 한글은 utf-8에서 3바이트, euc-kr에서 2바이트를 차지하기 때문에, utf-8이 euc-kr에 
