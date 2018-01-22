@@ -942,17 +942,22 @@ HTML의 개별 요소에 style 속성을 이용하여 스타일을 선언하는 
 
 ### 4.13 주석
 
-**기본 형식**<br>
-**작성자 정보 형식**<br>
-**의미 있는 그룹 영역의 형식**<br>
+* 신규 주석
+```
+/* 주석 내용 */
+```
+
+* 추가 주석
+```
+/* [WHB DEV PJH 180122] 오류 추가 */
+```
 
 ### 4.14 초기파일
 
 ```
 @charset "utf-8";
-/* NHN Web Standard 1Team JJS 090707, JJJ 090815 */
 
-/* Common */
+/* Normalize */
 body,p,h1,h2,h3,h4,h5,h6,ul,ol,li,dl,dt,dd,table,th,td,form,fieldset,legend,input,textare
 a,button,select{margin:0;padding:0}
 body,input,textarea,select,button,table{font-family:'돋움',Dotum, Helvetica,sansserif;font-size:12px}
