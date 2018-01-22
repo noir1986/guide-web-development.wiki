@@ -920,6 +920,8 @@ background-position, background-size, background-attachment, background-origin, 
 
 ### 4.9 z-index
 
+z-index 속성의 값 범위는 최소 10, 최고 1000이며, 10 단위로 증감한다. 단, 10 단위 사이의 예외가 발생하면 1 단위 값을 지정할 수 있다.
+
 ### 4.10 미디어 타입
 
 미디어 타입 선언을 위한 명령문(중괄호 포함)은 다음과 같이 세부 스타일을 지정하는 명령문과 줄로 구분한다.
