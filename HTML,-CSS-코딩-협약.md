@@ -386,7 +386,8 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 **3.8.3 폼 컨트롤 요소** <code>HTML</code>
 폼 컨트롤 요소를 마크업 할 때 form, fieldset, legend 요소를 다음과 같이 선언한다. 단, 필요에 따라 개별적으로 사용할 수 있다.
 
-* &lt;fieldset&gt; &lt;legend&gt;
+* &lt;fieldset&gt; &lt;legend&gt; <br>fieldset은 form 요소의 자식 노드로 선언하여 폼 컨트롤 요소들을 그루핑하기 위해 선언하고 legend는 fieldset 요소의 자식 요소로서 폼 컨트롤 요소들의 그룹 이름을 표현하기 위해 선언한다.
+
 ```
 <form>
 <fieldset>
@@ -396,7 +397,8 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 </form>
 ```
 
-* &lt;input&gt; (type=text, password, file)
+* &lt;input&gt; (type=text, password, file) <br>title 속성을 통해 스크린 리더 사용자는 주변 맥락에 대한 이해 없이 각 요소에 독립적으로 접근해도 폼을 이해할 수 있다.
+
 ```
 <label for="user_id">아이디</label> <input type="text" id="user_id" name="user_id">
 
