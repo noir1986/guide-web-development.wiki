@@ -489,14 +489,19 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 **3.8.6 기타 요소** <code>HTML</code>
 
 * &lt;a&gt;
+href, target, title 애트리뷰트를 선택적으로 선언한다.
 
 * &lt;img&gt;
+src, width, height, title, alt, usemap 속성을 선택적으로 선언한다.
 
 * &lt;map&gt;
+map 요소의 name 속성을 선언하여 img 요소의 usemap 속성과 같은 이름으로 커플링한다.
 
 * &lt;area&gt;
+shape, coords, href, target, title, alt 속성을 선택적으로 선언한다.
 
 * &lt;iframe&gt;
+iframe은 페이지 성능에 영향을 주기 때문에 지양한다.
 
 **3.8.7 초기파일** <code>HTML</code>
 
