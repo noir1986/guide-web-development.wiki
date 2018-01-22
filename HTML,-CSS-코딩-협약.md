@@ -958,7 +958,7 @@ z-index 속성의 값 범위는 최소 10, 최고 1000이며, 10 단위로 증�
 | IE8 | S{P:V\0} |  |  | S{_P:V} | S,x:-moz-any-link, x:default{P:V} | :root S{P:V} |
 | **IE9** | S{P:V\0} | :root S{P:V\0 !important} | :root S{P:V} |  | S,x:-moz-any-link, x:default{P:V} | :root S{P:V} |
 | Firefox | | S,x:-moz-any-link, x:default{P:V} |  |  | S,x:-moz-any-link, x:default{P:V} | :root S{P:V} |
-| **Safari/Chrome** |  |  |  |  |  | :root S{P:V} |
+| **Safari<br>Chrome** |  |  |  |  |  | :root S{P:V} |
 | Opera |  |  |  |  |  | :root S{P:V} |
 
 > **참고**<br>[약어 표기] S(Selector): 선택자, P(Property): 성질, V(Value): 값
