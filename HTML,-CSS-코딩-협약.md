@@ -453,6 +453,27 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 **3.8.4 표 요소** <code>HTML</code>
 
+* &lt;table&gt; <br>표의 요약 내용을 표기해야 할 때 summary 속성을 선택적으로 사용할 수 있다.
+
+* &lt;caption&gt; <br>표의 제목을 표현하기 위해 사용한다. caption 요소는 반드시 선언한다.
+
+* &lt;colgroup&gt; <br>col 요소를 그루핑하여 디자인을 제어할 때 선언한다. 이 요소는 선택적으로 사용한다.
+
+* &lt;col&gt; <br>width, span 속성을 아래와 같이 선택적으로 선언한다
+
+* &lt;thead&gt; <br>표 머리글을 그루핑할 때 선언한다.
+
+* &lt;tfoot&gt; <br>표 바닥글을 그루핑할 때 선택적으로 선언한다. tfoot 요소는 thead와 tbody 요소 사이에 위치해야 한다. 
+
+* &lt;th&gt; <br>scope, abbr, id 속성을 선언한다. scope 속성은 반드시 선언해야 한다.(id, Headers 사용 시 선언하지 않음). abbr과 id애트리뷰느는 선택적으로 선언한다.
+
+> scope 속성: th 요소에 동반되는 애트리뷰트로서 현재의 셀이 어느 셀의 제목인지 범위를 명시한다. scope 애트리뷰트의 값으로는 col, colgroup, row, rowgroup이 있다.
+
+> abbr 속성: th 요소에 동반되는 애트리뷰트로서 포함하고 있는 콘텐츠를 축약하여 표기 할 수 있을 때 약어를 표기하는 데 사용한다. 헤딩 셀의 내용을 반복해서 음성으로 출력하는 도구들은 abbr 애트리뷰트에 표기된 약어를 읽는다.
+
+* &lt;tbody&gt; <br>표 본문을 그루핑하기 위해 선언한다. 테이블의 본문(body)이 하나이고 <thead>나 <tfoot>이 없을 경우
+생략할 수 있다.
+
 ```
 <table summary="짬뽕은 자장면보다 500원 비싸고 열량이 50kcal 높다">
 <caption>자장면과 짬뽕의 가격과 열량 비교</caption>
@@ -485,31 +506,6 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 </tbody>
 </table>
 ```
-
-* &lt;table&gt; <br>표의 요약 내용을 표기해야 할 때 summary 속성을 선택적으로 사용할 수 있다.
-
-* &lt;caption&gt; <br>표의 제목을 표현하기 위해 사용한다. caption 요소는 반드시 선언한다.
-
-* &lt;colgroup&gt; <br>col 요소를 그루핑하여 디자인을 제어할 때 선언한다. 이 요소는 선택적으로 사용한다.
-
-* &lt;col&gt; <br>width, span 속성을 아래와 같이 선택적으로 선언한다
-
-* &lt;thead&gt; <br>표 머리글을 그루핑할 때 선언한다.
-
-* &lt;tfoot&gt; <br>표 바닥글을 그루핑할 때 선택적으로 선언한다. tfoot 요소는 thead와 tbody 요소 사이에 위치해야 한다. 
-
-* &lt;th&gt; <br>scope, abbr, id 속성을 선언한다. scope 속성은 반드시 선언해야 한다.(id, Headers 사용 시 선언하지 않음). abbr과 id애트리뷰느는 선택적으로 선언한다.
-
-> scope 애트리뷰트: <th> 요소에 동반되는 애트리뷰트로서 현재의 셀이 어느 셀의 제목인지 범
-위를 명시한다. scope 애트리뷰트의 값으로는 col, colgroup, row, rowgroup이 있다.
-
-> abbr 애트리뷰트: <th> 요소에 동반되는 애트리뷰트로서 포함하고 있는 콘텐츠를 축약하여 표기
-할 수 있을 때 약어를 표기하는 데 사용한다. 헤딩 셀의 내용을 반복해서 음성으로 출력하는 도
-구들은 abbr 애트리뷰트에 표기된 약어를 읽는다.
-
-* &lt;tbody&gt; <br>표 본문을 그루핑하기 위해 선언한다. 테이블의 본문(body)이 하나이고 <thead>나 <tfoot>이 없을 경우
-생략할 수 있다.
-
  
 **3.8.6 기타 요소** <code>HTML</code>
 
@@ -522,8 +518,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 * &lt;img&gt; <br>src, width, height, title, alt, usemap 속성을 선택적으로 선언한다.
 
 ```
-<img src="logo.gif" width="30" height="10" title="고객센터" alt="고객센터, 모든 궁금증이 해결되는
-곳" usemap="#help">
+<img src="logo.gif" width="30" height="10" title="고객센터" alt="고객지원" usemap="#help">
 ```
 
 * &lt;map&gt; <br>map 요소의 name 속성을 선언하여 img 요소의 usemap 속성과 같은 이름으로 커플링한다.
