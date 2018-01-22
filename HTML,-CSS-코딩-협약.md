@@ -56,11 +56,11 @@ id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음�
 이름은 영문 소문자로만 시작할 수 있다.
 단, CSS 주석문은 영문 대문자를 허용한다. (예: /* BBK DEV PJH 171221 */)
 
-| 잘못된 예| 올바른 예 |
-| ------------- |------------- |
+| 잘못된 예 | 올바른 예 |
+| ------------- | ------------- |
 | Btn | btn |
 | 2Btn | btn2 |
-| _btn  | btn |
+| _btn | btn |
 | btn_ | btn |
 
 ### 2.3 영문 소문자, 숫자, 하이픈(-) 조합
@@ -265,8 +265,8 @@ HTML 문서는 반드시 인코딩 정보를 선언한다. 인코딩 설정은 D
 ### 3.6 주석 <code>HTML</code>
 
 HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식에 맞게 작성한다.
-주석 기호와 주석 내용 사이에는 반드시 공백 한 칸이 있어야 한다.
-시작과 종료 주석의 주석 내용은 동일해야 한다.
+
+주석 기호와 주석 내용 사이에는 반드시 공백 한 칸이 있어야 하며 시작과 종료 주석의 주석 내용은 동일해야 한다.
 
 * 신규 주석 (단일 행)
 ```
@@ -287,6 +287,8 @@ HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식�
 <!-- //주석내용 -->
 ```
 
+> 마크업과 개발의 편의를 위해 작성한 주석은 실제 서비스를 적용할 때 반드시 삭제한다. (업무 편의상 적용하지 않음)
+
 ### 3.7 속성 (Attribute) <code>HTML</code>
 
 **8.1. 속성 선언 순서** <code>HTML</code><br>
@@ -294,13 +296,23 @@ HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식�
 선언한다.
 
 | 순서 | 의미 | 대표되는 속성 |
-| :------------- |:------------- |:------------- |
+| :------------- | :------------- | :------------- |
 | 1 | 일반  | rel, type | 
-| 3 | 값 | value, src, alt, href, title, for | 
+| 2 | 선택자 | name, id, class | 
+| 3 | 값 | value, src, alt, href, title, for... | 
 | 4 | 데이터 | data-* | 
-| 5 | 선택자 | name, id, class | 
 | 5 | css | style | 
 | 6 | 이벤트 | onclick, onchange, onmouseover, onmouseout... | 
+
+* 잘못된 예
+```
+<input data-action="edit" type="text" title="사용자ID" style="width:100px" onclick="func()" id="user_id" class="input-text" name="user_id">
+```
+
+* 올바른 예
+```
+<input type="text" id="user_id" class="input-text" name="user_id" title="사용자ID" data-action="edit" style="width:100px" onclick="func()">
+```
 
 ### 3.8 초기파일 <code>HTML</code>
 
