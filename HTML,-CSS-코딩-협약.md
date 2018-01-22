@@ -922,7 +922,43 @@ background-position, background-size, background-attachment, background-origin, 
 
 ### 4.10 미디어 타입
 
+미디어 타입 선언을 위한 명령문(중괄호 포함)은 다음과 같이 세부 스타일을 지정하는 명령문과 줄로 구분한다.
+인쇄를 위한 미디어 타입은 기본 CSS 파일의 가장 아랫부분에 선언한다.
+
+```
+/* For Print */
+@media print{
+    #header,.snb,.aside{display:none}
+}
+```
+
+> **참고**<br>
+> 미디어 타입은 각종 미디어(프린터, 모바일, 보조공학기기 등)에 대응하는 별도의 CSS 코드를 작성할 수 있게 한다. CSS 2.1 Specification에 따라 대응 가능한 미디어 타입은 아래와 같으며,
+> 가장 범용적으로 사용하는 타입은 print 타입이다.
+> - all (모든 출력 장치)
+> - aural (음성 출력)
+> - braille (점자 출력)
+> - handheld (포켓, 모바일)
+> - print (인쇄)
+> - projection (투사 장치)
+> - screen(컴퓨터회면)
+> - tty(고정폭 글자를 사용하기위한 미디어타입)
+> - tv(텔레비전 타입)
+
 ### 4.11 핵 (Hack)
+
+핵(hack)은 가능한 한 사용하지 않는다. 불가피하게 사용해야 할 때는 표 5-15에 제시된 핵만 사용하는 것을
+원칙으로 한다.
+
+| 브라우저 | 표준 DTD | 표준 DTD | 표준 DTD | Quirks Mode | Quirks Mode | Quirks Mode |
+| :------------- | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
+| IE6 | S{*P:V} | S{_P:V} | S{_P:V} | |  |  |
+| IE7 | S{*P:V} | S,x:-moz-any-link, x:default {P:V} | *+html S{P:V} | S{_P:V} |  S,x:-moz-any-link, x:default{P:V} |  |
+| IE8 | S{P:V\0} |  |  | S{_P:V} | S,x:-moz-any-link, x:default{P:V} | :root S{P:V} |
+| **IE9** | S{P:V\0} | :root S{P:V\0 !important} | :root S{P:V} |  | S,x:-moz-any-link, x:default{P:V} | :root S{P:V} |
+| Firefox | | S,x:-moz-any-link, x:default{P:V} |  |  | S,x:-moz-any-link, x:default{P:V} | :root S{P:V} |
+| **Safari/Chrome** |  |  |  |  |  | :root S{P:V} |
+| Opera |  |  |  |  |  | :root S{P:V} |
 
 ### 4.12 CSS 선언 타입
 CSS 선언 타입은 크게 세 가지로 분류하며, 용도에 맞게 사용한다.
