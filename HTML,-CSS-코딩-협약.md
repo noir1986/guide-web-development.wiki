@@ -384,6 +384,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 > HTML4.01 문서의 경우 <script>와 <style> 선언 시 type 속성을 선언한다.
 
 **3.8.3 폼 컨트롤 요소** <code>HTML</code>
+
 폼 컨트롤 요소를 마크업 할 때 form, fieldset, legend 요소를 다음과 같이 선언한다. 단, 필요에 따라 개별적으로 사용할 수 있다.
 
 * &lt;fieldset&gt; &lt;legend&gt; <br>fieldset은 form 요소의 자식 노드로 선언하여 폼 컨트롤 요소들을 그루핑하기 위해 선언하고 legend는 fieldset 요소의 자식 요소로서 폼 컨트롤 요소들의 그룹 이름을 표현하기 위해 선언한다.
@@ -421,13 +422,15 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 <input type="image" src="btn_confirm.gif" alt="확인">
 ```
 
-* &lt;button&gt;
+* &lt;button&gt; <br>type 애트리뷰트를 선언한다.
 ```
 <button type="button">열기</button>
 <button type="submit">전송</button>
 ```
 
-* &lt;select&gt;
+* &lt;select&gt; <br>동일한 스타일의 셀렉트 박스이나 너비값이 다르면 선택적으로 style 애트리뷰트를 이용하여 width값을
+제어한다.
+
 ```
 <label for="grade">등급</label>
 <select id="grade" style="width:100px">
@@ -440,10 +443,13 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 </select>
 ```
 
-* &lt;textarea&gt;
+* &lt;textarea&gt; <br>cols, rows 속성를 선언한다.
+
 ```
 <textarea name="contents" cols="30" rows="5" title="내용"></textarea>
 ```
+
+> CSS를 정상적으로 불러오지 못하는 상황에서도 사용에 문제가 없도록 cols, rows의 속성 값은 각각 최소 30, 5 이상이 되도록 선언한다. 
 
 **3.8.4 표 요소** <code>HTML</code>
 
