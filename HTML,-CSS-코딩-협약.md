@@ -470,26 +470,55 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 ```
 <colgroup>
 <col>
-<col>
 </colgroup>
 ```
 
-* &lt;col&gt; <br>width, span 속성을 아래와 같이 선택적으로 선언한다
+* &lt;col&gt; <br>width, span 속성을 아래와 같이 선택적으로 선언한다.
+
 ```
-**<col span="2" style="width:100px">**
-<col style="width:100px">
-<col style="width:100px">
-<col style="width:100px">
 <col>
+<col style="width:100px">
 <col style="width:50%">
-<col style="width:50%">
+<col span="2" style="width:100px">
 ```
 
 * &lt;thead&gt; <br>표 머리글을 그루핑할 때 선언한다.
 
+```
+<thead>
+<tr>
+<th>구분</th>
+<th scope="col" abbr="가격">가격(won)</th>
+<th scope="col" abbr="열량">열량(kcal)</th>
+</tr>
+</thead>
+```
+
 * &lt;tfoot&gt; <br>표 바닥글을 그루핑할 때 선택적으로 선언한다. tfoot 요소는 thead와 tbody 요소 사이에 위치해야 한다. 
 
+```
+<thead>
+...
+</thead>
+
+<tfooter>
+<tr>
+<th>계</th>
+<td>6,500</td>
+<td>650</td>
+</tr>
+</tfooter>
+
+<tbody>
+...
+</tbody>
+```
+
 * &lt;th&gt; <br>scope, abbr, id 속성을 선언한다. scope 속성은 반드시 선언해야 한다.(id, Headers 사용 시 선언하지 않음). abbr과 id애트리뷰느는 선택적으로 선언한다.
+
+```
+<th scope="col" abbr="가격">음식값</th>
+```
 
 > scope 속성: th 요소에 동반되는 애트리뷰트로서 현재의 셀이 어느 셀의 제목인지 범위를 명시한다. scope 애트리뷰트의 값으로는 col, colgroup, row, rowgroup이 있다.
 
@@ -498,6 +527,17 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 * &lt;tbody&gt; <br>표 본문을 그루핑하기 위해 선언한다. 테이블의 본문(body)이 하나이고 <thead>나 <tfoot>이 없을 경우
 생략할 수 있다.
 
+```
+<tbody>
+<tr>
+<th scope="row">자장면</th>
+<td>3,000</td>
+<td>300</td>
+</tr>
+</tbody>
+```
+
+* 올바른 예
 ```
 <table summary="짬뽕은 자장면보다 500원 비싸고 열량이 50kcal 높다">
 <caption>자장면과 짬뽕의 가격과 열량 비교</caption>
