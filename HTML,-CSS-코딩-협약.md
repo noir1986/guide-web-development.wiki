@@ -291,7 +291,6 @@ HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식�
 
 ### 3.7 속성 (Attribute) <code>HTML</code>
 
-**8.1. 속성 선언 순서** <code>HTML</code><br>
 특정 요소에 class, style을 선언할 때는 선언 순서를 준수한다. 다음과 같이 class와 style은 제일 뒷부분에
 선언한다.
 
@@ -314,7 +313,38 @@ HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식�
 <input type="text" id="user_id" class="input-text" name="user_id" title="사용자ID" data-action="edit" style="width:100px" onclick="func()">
 ```
 
-### 3.8 초기파일 <code>HTML</code>
+### 3.8 요소 (Element) <code>HTML</code>
+
+** 3.8.1 html ** <code>HTML</code>
+
+class 속성은 선언하지 않는다.
+
+* HTML5 (기본)
+
+```
+<html lang="ko">
+```
+
+* HTML 4.01 Transitional, XHTML 1.0 Transitional
+```
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+```
+
+> lang 애트리뷰트는 User Agent가 언어를 올바로 해석할 수 있게 도와주며, 검색과 음성 장치(speech
+> synthesizers)에 활용된다. 언어 코드는 모든 요소에 사용할 수 있지만 HTML 요소에 해당 문서의 주 언어
+> 코드만 선언한다.
+
+> HTML 4.01 Specification, XHTML 1.0 Specification에서 자연어는 RFC 1766에 명시된 언어 코드를
+> 사용한다. RFC1766은 각각 ISO639, ISO3166을 참조하며, ISO Specification은 유료이므로 아래 웹 페이지를
+참조한다.
+
+> MSDN Language Codes: http://msdn.microsoft.com/en-au/library/ms533052(VS.85).aspx
+자주 사용하는 국가코드는 en(영어), ja(일본어), zh-cn(중국어)이다.
+
+** 3.8.2 head ** <code>HTML</code>
+meta, title, link, style, script 순서로 요소를 선언한다.
+
+** 3.8.3 초기파일 ** <code>HTML</code>
 
 * 웹사이트
 ```<!DOCTYPE html>
