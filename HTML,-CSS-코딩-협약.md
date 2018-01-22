@@ -960,6 +960,11 @@ background-position, background-size, background-attachment, background-origin, 
 | **Safari/Chrome** |  |  |  |  |  | :root S{P:V} |
 | Opera |  |  |  |  |  | :root S{P:V} |
 
+> **참고**<br> 약어 표기
+> - S(Selector): 선택자
+> - P(Property): 성질
+> - V(Value): 값
+
 ### 4.12 CSS 선언 타입
 CSS 선언 타입은 크게 세 가지로 분류하며, 용도에 맞게 사용한다.
 
