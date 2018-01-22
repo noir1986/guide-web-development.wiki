@@ -918,13 +918,13 @@ background-position, background-size, background-attachment, background-origin, 
 * 올바른 예
 <pre><code>font-family:'돋움',dotum</code></pre>
 
-### z-index
+### 4.9 z-index
 
-### 미디어 타입
+### 4.10 미디어 타입
 
-### 핵 (Hack)
+### 4.11 핵 (Hack)
 
-### CSS 선언 타입
+### 4.12 CSS 선언 타입
 CSS 선언 타입은 크게 세 가지로 분류하며, 용도에 맞게 사용한다.
 
 **1. 익스터널 타입 (External Type)**<br>
@@ -940,12 +940,29 @@ HTML의 개별 요소에 style 속성을 이용하여 스타일을 선언하는 
 하는 경우 사용한다. 속성 값에 사용되는 %와 같은 특수기호는 Character entity references로 변환하지
 않는다. 작성 예는 다음과 같다.
 
-### 주석
+### 4.13 주석
 
 **기본 형식**<br>
 **작성자 정보 형식**<br>
 **의미 있는 그룹 영역의 형식**<br>
 
-### 초기화
+### 4.14 초기파일
+
+```
+@charset "utf-8";
+/* NHN Web Standard 1Team JJS 090707, JJJ 090815 */
+
+/* Common */
+body,p,h1,h2,h3,h4,h5,h6,ul,ol,li,dl,dt,dd,table,th,td,form,fieldset,legend,input,textare
+a,button,select{margin:0;padding:0}
+body,input,textarea,select,button,table{font-family:'돋움',Dotum, Helvetica,sansserif;font-size:12px}
+img,fieldset{border:0}
+ul,ol{list-style:none}
+em,address{font-style:normal}
+a{text-decoration:none}
+a:hover,a:active,a:focus{text-decoration:underline}
+.blind{visibility:hidden;overflow:hidden;position:absolute;top:0;left:0;width:1px;height:
+1px;font-size:0;line-height:0}
+```
 
 https://cssminifier.com/
