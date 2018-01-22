@@ -478,23 +478,25 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 </table>
 ```
 
-* table
-* caption
-* colgroup
-* thead
-* tfoot
-* th
-* tbody
+* &lt;table&gt;
+* &lt;caption&gt;
+* &lt;colgroup&gt;
+* &lt;thead&gt;
+* &lt;tfoot&gt;
+* &lt;th&gt;
+* &lt;tbody&gt;
 
-**3.8.6 기타 요소
+**3.8.6 기타 요소** <code>HTML</code>
 
-* 이미지 (Image)
+* &lt;a&gt;
 
-* 맵 (map)
+* &lt;img&gt;
 
-* 에어리어 (area)
+* &lt;map&gt;
 
-* 아이프레임 (iframe)
+* &lt;area&gt;
+
+* &lt;iframe&gt;
 
 **3.8.7 초기파일** <code>HTML</code>
 
