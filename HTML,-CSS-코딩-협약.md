@@ -489,19 +489,61 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 **3.8.6 기타 요소** <code>HTML</code>
 
 * &lt;a&gt;
+
 href, target, title 애트리뷰트를 선택적으로 선언한다.
 
+```
+<a href="print.nhn" target="_blank" title="새창">인쇄하기</a>
+```
+
 * &lt;img&gt;
+
 src, width, height, title, alt, usemap 속성을 선택적으로 선언한다.
 
+```
+<img src="logo.gif" width="30" height="10" title="고객센터" alt="고객센터, 모든 궁금증이 해결되는
+곳" usemap="#help">
+```
+
 * &lt;map&gt;
+
 map 요소의 name 속성을 선언하여 img 요소의 usemap 속성과 같은 이름으로 커플링한다.
 
+```
+<img src="img_main.gif" width="696" height="196" title="한글날이벤트" alt="한글날이벤트, 한글을
+글꼴로 나눕니다" usemap="#help">
+<map name="help">
+<area shape="rect" coords="506,48,608,139" href="#" target="_blank" title="고객센터"
+alt="고객센터, 모든 궁금증이 해결되는 곳">
+</map>
+```
+
 * &lt;area&gt;
+
 shape, coords, href, target, title, alt 속성을 선택적으로 선언한다.
 
+```
+<area shape="rect" coords="506,48,608,139" href="#" target="_blank" title="새창" alt="고객센터, 모든 궁금증이 해결되는 곳">
+```
+
 * &lt;iframe&gt;
+
 iframe은 페이지 성능에 영향을 주기 때문에 지양한다.
+
+```
+<iframe src="nbox.html" width="410" height="800" title="공지사항 게시판" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+```
+
+> frame을 포함하는 페이지의 도메인과 iframe에서 불러오는 페이지의 도메인이 다르면, 크로스 도메인 설정을 위해 별도의 소스 코드가 추가되어 성능에 영향을 줄 수 있다.
+
+> iframe의 높이값이 콘텐츠에 따라 유동적이어야 한다면 별도의 자바스크립트 코드가 추가되어 성능에 영향을 줄 수 있다.
+
+> 검색 엔진에서 iframe의 내용만 추출하여 표시하면 전체 페이지의 레이아웃이 비정상적으로 보일 수 있으며, 주변 맥락(머리글, 바닥글, 메뉴)이 노출되지 않아 검색 엔진 최적화(SEO) 관점에서 적합하지 않다.
+
+> iframe은 가장 마지막으로 로딩되기 때문에 페이지 로딩 초기에는 화면이 비어 보일 수 있다.
+
+> 모바일에서는 iframe 스크롤에 대한 렌더링이 브라우저별로 다르며, CSS 말 줄임이 동작하지 않는 브라우저가 있다.
+
 
 **3.8.7 초기파일** <code>HTML</code>
 
