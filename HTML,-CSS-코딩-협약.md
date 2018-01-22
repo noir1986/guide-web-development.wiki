@@ -383,10 +383,10 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 > HTML4.01 문서의 경우 <script>와 <style> 선언 시 type 속성을 선언한다.
 
-**3.8.3 양식 (form)** <code>HTML</code>
+**3.8.3 폼 컨트롤 요소** <code>HTML</code>
 폼 컨트롤 요소를 마크업 할 때 form, fieldset, legend 요소를 다음과 같이 선언한다. 단, 필요에 따라 개별적으로 사용할 수 있다.
 
-* fieldset, legend
+* &lt;fieldset&gt; &lt;legend&gt;
 ```
 <form>
 <fieldset>
@@ -396,7 +396,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 </form>
 ```
 
-* input (text, password, file)
+* &lt;input&gt; (type=text, password, file)
 ```
 <label for="user_id">아이디</label> <input type="text" id="user_id" name="user_id">
 
@@ -405,7 +405,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 > 동일한 스타일의 너비값이 다를 경우 style 속성를 이용하여 width값을 제어한다.
 
-* input (checkbox, radio)
+* &lt;input&gt; (type=checkbox, radio)
 ```
 <input type="radio" name="alignment" id="align_left"> 
 <label for="align_lft">왼쪽정렬</label>
@@ -414,18 +414,18 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 <label for="soccer">축구</label>
 ```
 
-* input (image)
+* &lt;input&gt; (type=image)
 ```
 <input type="image" src="btn_confirm.gif" alt="확인">
 ```
 
-* button 
+* &lt;button&gt;
 ```
 <button type="button">열기</button>
 <button type="submit">전송</button>
 ```
 
-* select
+* &lt;select&gt;
 ```
 <label for="grade">등급</label>
 <select id="grade" style="width:100px">
@@ -438,12 +438,12 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 </select>
 ```
 
-* textarea
+* &lt;textarea&gt;
 ```
 <textarea name="contents" cols="30" rows="5" title="내용"></textarea>
 ```
 
-**3.8.4 표 (Table)** <code>HTML</code>
+**3.8.4 표 요소** <code>HTML</code>
 
 ```
 <table summary="짬뽕은 자장면보다 500원 비싸고 열량이 50kcal 높다">
