@@ -947,8 +947,7 @@ background-position, background-size, background-attachment, background-origin, 
 
 ### 4.11 핵 (Hack)
 
-핵(hack)은 가능한 한 사용하지 않는다. 불가피하게 사용해야 할 때는 표 5-15에 제시된 핵만 사용하는 것을
-원칙으로 한다.
+핵(hack)은 가능한 한 사용하지 않는다. 불가피하게 사용해야 할 때는 제시된 핵만 사용한다.
 
 | 브라우저 | 표준 DTD | 표준 DTD | 표준 DTD | Quirks Mode | Quirks Mode | Quirks Mode |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
