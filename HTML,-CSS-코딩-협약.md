@@ -455,11 +455,35 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;table&gt; <br>표의 요약 내용을 표기해야 할 때 summary 속성을 선택적으로 사용할 수 있다.
 
+```
+<table summary="표 요약 내용">
+```
+
 * &lt;caption&gt; <br>표의 제목을 표현하기 위해 사용한다. caption 요소는 반드시 선언한다.
+
+```
+<caption>표 제목/caption>
+```
 
 * &lt;colgroup&gt; <br>col 요소를 그루핑하여 디자인을 제어할 때 선언한다. 이 요소는 선택적으로 사용한다.
 
+```
+<colgroup>
+<col>
+<col>
+</colgroup>
+```
+
 * &lt;col&gt; <br>width, span 속성을 아래와 같이 선택적으로 선언한다
+```
+**<col span="2" style="width:100px">**
+<col style="width:100px">
+<col style="width:100px">
+<col style="width:100px">
+<col>
+<col style="width:50%">
+<col style="width:50%">
+```
 
 * &lt;thead&gt; <br>표 머리글을 그루핑할 때 선언한다.
 
