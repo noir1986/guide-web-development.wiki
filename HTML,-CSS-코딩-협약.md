@@ -383,7 +383,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 > HTML4.01 문서의 경우 <script>와 <style> 선언 시 type 속성을 선언한다.
 
-**3.8.3 form** <code>HTML</code>
+**3.8.3 양식 (form)** <code>HTML</code>
 폼 컨트롤 요소를 마크업 할 때 form, fieldset, legend 요소를 다음과 같이 선언한다. 단, 필요에 따라 개별적으로 사용할 수 있다.
 
 * fieldset, legend
@@ -443,7 +443,60 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 <textarea name="contents" cols="30" rows="5" title="내용"></textarea>
 ```
 
-**3.8.4 초기파일** <code>HTML</code>
+**3.8.4 표 (Table)** <code>HTML</code>
+
+```
+<table summary="짬뽕은 자장면보다 500원 비싸고 열량이 50kcal 높다">
+<caption>자장면과 짬뽕의 가격과 열량 비교</caption>
+<col span="2" style="width:100%">
+<thead>
+<tr>
+<th scope="col" >구분</th>
+<th scope="col" abbr="가격">가격(won)</th>
+<th scope="col" abbr="열량">열량(kcal)</th>
+</tr>
+</thead>
+<tfoot>
+<tr>
+<th scope="row" >계</th>
+<td>6,500</td>
+<td>650</td>
+</tr>
+</tfoot>
+<tbody>
+<tr>
+<th scope="row">자장면</th>
+<td>3,000</td>
+<td>300</td>
+</tr>
+<tr>
+<th scope="row">짬뽕</th>
+<td>3,500</td>
+<td>350</td>
+</tr>
+</tbody>
+</table>
+```
+
+* table
+* caption
+* colgroup
+* thead
+* tfoot
+* th
+* tbody
+
+**3.8.6 기타 요소
+
+* 이미지 (Image)
+
+* 맵 (map)
+
+* 에어리어 (area)
+
+* 아이프레임 (iframe)
+
+**3.8.7 초기파일** <code>HTML</code>
 
 * 웹사이트
 ```<!DOCTYPE html>
