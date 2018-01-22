@@ -406,12 +406,42 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 > 동일한 스타일의 너비값이 다를 경우 style 속성를 이용하여 width값을 제어한다.
 
 * input (checkbox, radio)
+```
+<input type="radio" name="alignment" id="align_left"> 
+<label for="align_lft">왼쪽정렬</label>
 
-* input (button, submit, image)
+<input type="checkbox" name="sports" id="soccer"> 
+<label for="soccer">축구</label>
+```
+
+* input (image)
+```
+<input type="image" src="btn_confirm.gif" alt="확인">
+```
+
+* button 
+```
+<button type="button">열기</button>
+<button type="submit">전송</button>
+```
 
 * select
+```
+<label for="grade">등급</label>
+<select id="grade" style="width:100px">
+<option>1등급</option>
+<option>2등급</option>
+</select>
+
+<select title="등급" style="width:100px">
+<option>등급</option>
+</select>
+```
 
 * textarea
+```
+<textarea name="contents" cols="30" rows="5" title="내용"></textarea>
+```
 
 **3.8.4 초기파일** <code>HTML</code>
 
