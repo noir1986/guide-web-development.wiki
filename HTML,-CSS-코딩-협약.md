@@ -315,7 +315,7 @@ HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식�
 
 ### 3.8 요소 (Element) <code>HTML</code>
 
-**3.8.1 html** <code>HTML</code>
+**3.8.1 html 요소** <code>HTML</code>
 
 class 속성은 선언하지 않는다.
 
@@ -341,7 +341,7 @@ class 속성은 선언하지 않는다.
 > MSDN Language Codes: http://msdn.microsoft.com/en-au/library/ms533052(VS.85).aspx
 자주 사용하는 국가코드는 en(영어), ja(일본어), zh-cn(중국어)이다.
 
-**3.8.2 head** <code>HTML</code>
+**3.8.2 head 요소** <code>HTML</code>
 
 meta, title, link, style, script 순서로 요소를 선언한다.
 
