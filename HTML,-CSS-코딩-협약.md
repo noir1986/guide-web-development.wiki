@@ -379,7 +379,41 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 </head>
 ```
 
-**3.8.3 초기파일** <code>HTML</code>
+> language 속성은 HTML 4 이전 버전의 하위 호환성을 위해 사용하는 비표준 속성으로, 사용하지 않는다.
+
+> HTML4.01 문서의 경우 <script>와 <style> 선언 시 type 속성을 선언한다.
+
+**3.8.3 form** <code>HTML</code>
+폼 컨트롤 요소를 마크업 할 때 form, fieldset, legend 요소를 다음과 같이 선언한다. 단, 필요에 따라 개별적으로 사용할 수 있다.
+
+* fieldset, legend
+```
+<form>
+<fieldset>
+<legend>개인정보</legend>
+...
+</fieldset>
+</form>
+```
+
+* input (text, password, file)
+```
+<label for="user_id">아이디</label> <input type="text" id="user_id" name="user_id">
+
+<input type="password" id="user_password" name="user_password" title="비밀번호">
+```
+
+> 동일한 스타일의 너비값이 다를 경우 style 속성를 이용하여 width값을 제어한다.
+
+* input (checkbox, radio)
+
+* input (button, submit, image)
+
+* select
+
+* textarea
+
+**3.8.4 초기파일** <code>HTML</code>
 
 * 웹사이트
 ```<!DOCTYPE html>
