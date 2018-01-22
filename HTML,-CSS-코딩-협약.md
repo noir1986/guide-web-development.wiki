@@ -607,7 +607,7 @@ alt="고객센터, 모든 궁금증이 해결되는 곳">
 ```
 <iframe src="nbox.html" width="410" height="800" title="공지사항 게시판" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 ```
-
+> **참고**<br>
 > frame을 포함하는 페이지의 도메인과 iframe에서 불러오는 페이지의 도메인이 다르면, 크로스 도메인 설정을 위해 별도의 소스 코드가 추가되어 성능에 영향을 줄 수 있다.
 
 > iframe의 높이값이 콘텐츠에 따라 유동적이어야 한다면 별도의 자바스크립트 코드가 추가되어 성능에 영향을 줄 수 있다.
@@ -688,18 +688,23 @@ alt="고객센터, 모든 궁금증이 해결되는 곳">
 ```
 
 ## 4. CSS 코드 작성 규칙
-### 1. 기본 규칙 <code>CSS</code>
-**1.1 W3C Validation** <code>CSS</code><br>
+
+### 4.1 기본 규칙 <code>CSS</code>
+
+**4.1.1 W3C Validation** <code>CSS</code>
+
 CSS는 사용 가능한 Hack과 CSS3 속성을 제외하고 W3C Validation을 통과해야 한다.
 
-**1.2 영문 소문자 사용** <code>CSS</code><br>
+**4.1.2 영문 소문자 사용** <code>CSS</code>
+
 모든 속성은 영문 소문자로만 작성한다.
 
 | 잘못된 예 | 올바른 예 |
 | :------------- |:------------- |
 | .Class {Background-Color: #FFFFFF} | .class {background-color: #fff} | 
 
-**1.3 따옴표 사용 범위** <code>CSS</code><br>
+**4.1.3 따옴표 사용 범위** <code>CSS</code>
+
 공백이 포함된 폰트명, 한글 폰트명, 문자열 데이터 타입, filter 속성의 파라미터값은 작은따옴표(' ')로 감싸며,
 @charset 선언 시에는 속성 값을 큰따옴표(" ")로 감싼다. 그 외의 경우에는 따옴표를 사용하지 않는다. filter
 속성의 파라미터값에 따옴표를 사용하는 것은 선택사항이다.
@@ -725,7 +730,7 @@ url 데이터 타입에는 작은 따옴표를 사용하지 않는다.
 }
 </code></pre>
 
-**1.4 마지막 세미콜론 사용 지양** <code>CSS</code><br>
+**4.1.4 마지막 세미콜론 사용 지양** <code>CSS</code><br>
 마지막 속성의 세미콜론(;)은 삭제한다.
 
 * 잘못된 예
@@ -734,7 +739,7 @@ url 데이터 타입에는 작은 따옴표를 사용하지 않는다.
 * 올바른 예
 <pre><code>.class {width: 100px; height: 100px}</code></pre>
 
-### 2. 들여쓰기 <code>CSS</code>
+### 4.2 들여쓰기 <code>CSS</code>
 CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호”{}”가 중첩되는 경우 예외로 한다
 
 * 잘못된 예
@@ -753,7 +758,7 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
 }
 </code></pre>
 
-### 3. 공백 <code>CSS</code> 
+### 4.3 공백 <code>CSS</code> 
 쉼표로 구분되는 선택자 간 공백, 속성 간 공백 및 속성 값 사이 공백, 중괄호 좌, 우 공백은 제거한다.
 
 * 잘못된 예
@@ -762,7 +767,7 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
 * 올바른 예
 <pre><code>a:hover,a:active,a:focus{text-decoration:none;color:#000}</code></pre>
 
-### 4. 빈줄 (Line Break)<code>CSS</code>
+### 4.4 빈줄 (Line Break)<code>CSS</code>
 의미 있는 객체를 구분하기 위하여 코드 그룹 간 1줄씩 빈 줄을 넣을 수 있다. 단, 빈 줄의 간격은 1줄을
 초과하지 않게 한다.
 
@@ -787,7 +792,7 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
 .class2 img{border:1px solid #eee}
 </code></pre>
 
-### 5. 줄바꿈 <code>CSS</code>
+### 4.5 줄바꿈 <code>CSS</code>
 속성, 속성 값 사이 줄 바꿈은 허용하지 않는다. 단, 선택자와 중괄호”{}”가 중첩되는 경우 예외로 한다.
 
 * 잘못된 예
@@ -813,7 +818,7 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
   #header{display:none}
 }</code></pre>
 
-### 6. 인코딩 (Encoding)<code>CSS</code>
+### 4.6 인코딩 (Encoding)<code>CSS</code>
 폰트 이름이 영문이 아닐 때 이를 브라우저에서 바르게 표현하고, HTML에서 불러온 스타일을 제대로
 렌더링하려면 반드시 CSS 인코딩을 선언해야 한다. 
 
@@ -822,14 +827,14 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
 > HTML과 동일한 인코딩을 문서 첫 줄에 공백 없이 선언한다. 
 > 파일을 저장할 때는 반드시 선언한 인코딩과 동일한 인코딩을 선택한다.
 
-### 7. 선택자 (Selector) <code>CSS</code>
-**7.1. 공통 선택자 사용 지양** <code>CSS</code><br>
+### 4.7 선택자 (Selector) <code>CSS</code>
+**4.7.1 공통 선택자 사용 지양** <code>CSS</code><br>
 최 상위 공통 선택자 '*'는 웹 페이지의 성능을 떨어뜨리고, Internet Explorer에서는 주석까지 영향을 받을 수 있으므로 사용하지 않는다.
 
-**7.2. id 선택자 범위** <code>CSS</code><br>
+**4.7.2 id 선택자 범위** <code>CSS</code><br>
 id 선택자는 2.2 id 및 class 네이밍 규칙에서 정의한 레이아웃(wrap, header, container, content, footer)에만 사용한다.
 
-**7.3. 다중선택자 사용** <code>CSS</code><br>
+**4.7.3 다중선택자 사용** <code>CSS</code><br>
 대응 범위에 인터넷 익스플로러 6.0 브라우저 환경이 포함 될 경우 다중선택자 오류가 발생하므로 id와 class, class와 class 간의 다중선택자를 사용하지 않는다.
 
 * 잘못된 예
@@ -859,8 +864,8 @@ id 선택자는 2.2 id 및 class 네이밍 규칙에서 정의한 레이아웃(w
 &lt;p class="class bg"&gt;다중선택자&lt;/p&gt;
 &lt;p class="class bg_v1"&gt;다중선택자&lt;/p&gt;</code></pre>
 
-### 8. 성질 (property)<code>CSS</code><br>
-**8.1. 성질 선언 순서** <code>CSS</code><br>
+### 4.8. 성질 (property)<code>CSS</code><br>
+**4.8.1 성질 선언 순서** <code>CSS</code><br>
 성질을 선언할 때는 그 쓰임새가 레이아웃과 관련이 큰 것에서 시작하여 레이아웃과 무관한 것 순서로
 선언한다.
 
@@ -875,7 +880,7 @@ id 선택자는 2.2 id 및 class 네이밍 규칙에서 정의한 레이아웃(w
 > 속성 선언 순서 기준: 1: 레이아웃, 2: BOX, 3: 배경, 4: 폰트, 5: 기타 순으로 선언한다.<br>
 > 밴더속성과 핵속성은 해당 속성 뒤에 선언한다. 
 
-**8.2. 속성 값 축약** <code>CSS</code><br>
+**4.8.2 속성 값 축약** <code>CSS</code><br>
 CSS 최적화를 위해 다음과 같이 속성 값을 축약한다.
 
 | 축약 전 | 축약 후 | 설명 |
@@ -885,7 +890,7 @@ CSS 최적화를 위해 다음과 같이 속성 값을 축약한다.
 | top:0px | top:0 | 0값 | 
 | padding:20px 20px 20px 20px<br>margin:0 auto 0 auto | padding:20px<br>margin:0 auto | 동일한 속성 값 | 
 
-**8.3. 약식 속성 사용 범위** <code>CSS</code><br>
+**4.8.3 약식 속성 사용 범위** <code>CSS</code><br>
 border 와 background 는 약식 속성을 우선적으로 사용하며, font 약식 속성은 사용하지 않는다.
 
 * border
@@ -903,7 +908,7 @@ background-position, background-size, background-attachment, background-origin, 
 폰트 스타일은 약식 속성으로 선언하면, font-weight:bold는 상속되지 않고 font 속성의 디폴트값인 font-weight:normal로
 변경되기 때문에 불필요한 속성 값을 선언해야 하는 문제가 발생하므로 약식 속성 선언하지 않는다.
 
-**8.4. 한글 폰트 선언** <code>CSS</code><br>
+**4.8.4 한글 폰트 선언** <code>CSS</code><br>
 영문폰트만 선언할 경우 특정 브라우저에서 폰트를 올바르게 출력하지 못하는 경우가 있으므로 한글 폰트
 선언 시 한글, 영문 폰트를 모두 선언한다.
 
