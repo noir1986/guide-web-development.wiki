@@ -11,7 +11,7 @@
 
 ## 1. 용어
 
-### 1.1 변수 (Variable)
+### 1.1 변수 (Variable) `ES5` `ES6`
 
 ### 1.2 상수 (Constant)
 
