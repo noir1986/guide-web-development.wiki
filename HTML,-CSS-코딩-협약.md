@@ -8,7 +8,7 @@
 한다. 적어도 한 프로젝트의 마크업 코드는 같은 협약에 따라 작성해야 한다. 
 
 ## 목차
-* [1. 용어](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#용어)
+* [1. 용어](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#1-%EC%9A%A9%EC%96%B4)
 * [2. 네이밍](https://github.com/noir1986/guide-web-development/wiki/HTML%2C-CSS-%EC%BD%94%EB%94%A9%ED%98%91%EC%95%BD/_edit#2-%EB%84%A4%EC%9D%B4%EB%B0%8D)
 * [3. HTML 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#html-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99)
 * [4. CSS 코드 작성 규칙](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#css-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99)
