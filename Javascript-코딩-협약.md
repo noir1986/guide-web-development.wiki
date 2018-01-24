@@ -5,7 +5,7 @@
 
 
 ## 목차
-* [1. 용어](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-코딩-협약#용어)
+* [1. 용어](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#1-%EC%9A%A9%EC%96%B4)
 * [2. 네이밍](https://github.com/noir1986/guide-web-development/wiki/HTML%2C-CSS-%EC%BD%94%EB%94%A9%ED%98%91%EC%95%BD/_edit#2-%EB%84%A4%EC%9D%B4%EB%B0%8D)
 
 ## 1. 용어
