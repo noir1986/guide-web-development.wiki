@@ -21,7 +21,7 @@
 
 ### 1.5 함수 (Function)
 
-_[목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)_
+[목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 2. 네이밍
 
@@ -42,8 +42,8 @@ private은 '_'로 시작
 커스텀 객체의 프로퍼티 이름에도 동일
 카멜케이스
 
-```
-```
+`
+`
 
 ## 3. 기본 규칙
 
@@ -97,3 +97,6 @@ Javascript 코드를 작성할 때 다음과 같은 기본 규칙을 준수한�
 
 https://javascript-minifier.com/
 http://dean.edwards.name/packer/
+***
+
+***
