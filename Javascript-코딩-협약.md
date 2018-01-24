@@ -48,7 +48,10 @@ private은 '_'로 시작
 
 * 잘못된 예
 ```
-
+// 숫자, 문자, 불린
+var cat = "rusian blue";
+var age = 6;
+var neutralization = true;
 ```
 
 * 올바른 예
@@ -60,12 +63,12 @@ private은 '_'로 시작
 
 * 잘못된 예
 ```
-
+Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
 ```
 
 * 올바른 예
 ```
-
+Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
 ```
 
 **2.1.3 배열**
