@@ -45,7 +45,7 @@ HTML 문서를 구성하는 요소를 의미한다. 일반적으로 시작 태�
 이 문서에서 약속어는 객체, 이미지, 파일 및 폴더의 네이밍 시 의미를 일관되게 표현하기 위해 미리 지정해
 놓은 일종의 언어 규칙을 의미한다.
 
-* [목록으로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
+[목록으로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 2. 네이밍
 id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음과 같은 기본 네이밍 규칙을 준수한다.
@@ -135,7 +135,7 @@ id/class, 이미지, 파일, 폴더의 네이밍 규칙을 설명한다. 다음�
 | bg_Main.png | bg_main.png | 영문 소문자만 사용한다. |
 | 1ico_new.png | ico_new.png | 영문 소문자만 사용한다. |
 
-* [목록으로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
+[목록으로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 3. HTML 코드 작성 규칙
 HTML 코드의 기본 작성 규칙과 들여쓰기, 빈 줄 사용, DTD 및 인코딩 선언, 주석 표기 규칙을 설명한다.
@@ -691,7 +691,7 @@ alt="고객센터, 모든 궁금증이 해결되는 곳">
 </html>
 ```
 
-* [목록으로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
+[목록으로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 4. CSS 코드 작성 규칙
 
@@ -1029,6 +1029,6 @@ a:hover,a:active,a:focus{text-decoration:underline}
 1px;font-size:0;line-height:0}
 ```
 
-* [목록으로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
+[목록으로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 https://cssminifier.com/
