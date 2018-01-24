@@ -14,7 +14,7 @@
 
 1.5 함수 (Function)
 
-## 2. 용어
+## 2. 네이밍
 
 https://javascript-minifier.com/
 http://dean.edwards.name/packer/
