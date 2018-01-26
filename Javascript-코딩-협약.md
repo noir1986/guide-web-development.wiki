@@ -127,12 +127,25 @@ var jsonOrder = {
 
 * 잘못된 예
 ```
-
+//
+function Available(qty) {
+    if ( qty ) {
+        return false;   
+    } else {
+        return true;
+    }
+}
 ```
 
 * 올바른 예
 ```
-
+function isAvailable(qty) {
+    if ( qty ) {
+        return false;   
+    } else {
+        return true;
+    }
+}
 ```
 
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
