@@ -135,6 +135,10 @@ function Available(qty) {
         return true;
     }
 }
+
+function edit() {
+
+}
 ```
 
 * 올바른 예
@@ -145,6 +149,18 @@ function isAvailable(qty) {
     } else {
         return true;
     }
+}
+
+function onEdit() {
+
+}
+
+function getName () {
+
+}
+
+function setName () {
+
 }
 ```
 
