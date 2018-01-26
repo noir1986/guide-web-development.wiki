@@ -48,37 +48,37 @@ private은 '_'로 시작
 
 * 잘못된 예
 ```
-// 숫자, 문자, 불린
-var CAT = "rusian blue";
-var Age = 6;
-var Neutralization = true;
+// 숫자, 문자, 불린, 객체, 정규식
+var CAT = "rusian blue"; // 대문자 사용
+var Age = 6; //파스칼 케이스 사용
+var varNeutralization = true; // 예약어 사용
+var header = document.getElementById("header"),
+    footer = document.getElementById("footer"); // 여러 변수를 동시에 선언
+var regex_number = /[0-9]/; // 언더바 사용
 
 // 배열
-var title = ["Dark Soul", "Monster Hunter"];
-
-// 정규식
-var reNumber = /[0-9]/;
+var title = ["Dark Soul", "Monster Hunter"]; // 변수명이 복수형이 아님
 ```
 
 * 올바른 예
 ```
-// 숫자, 문자, 불린
+// 숫자, 문자, 불린, 객체, 정규식
 var cat = "rusian blue";
 var age = 6;
 var neutralization = true;
+var header = document.getElementById("header");
+var footer = document.getElementById("footer");
+var regExNumber = /[0-9]/;
 
 // 배열
 var titles = ["Dark Soul", "Monster Hunter"];
-
-// 정규식
-var regexNumber = /[0-9]/;
 ```
 
 **2.1.2 상수**
 
 * 잘못된 예
 ```
-Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
+Const apiKey = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1"; // 카멜 케이스 사용
 ```
 
 * 올바른 예
