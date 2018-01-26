@@ -52,11 +52,18 @@ private은 '_'로 시작
 var cat = "rusian blue";
 var age = 6;
 var neutralization = true;
+
 ```
 
 * 올바른 예
 ```
+// 숫자, 문자, 불린
+var cat = "rusian blue";
+var age = 6;
+var neutralization = true;
 
+// 정규식
+var regexNumber = /[0-9]/;
 ```
 
 **2.1.2 상수**
