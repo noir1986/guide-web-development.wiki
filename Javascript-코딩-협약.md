@@ -49,10 +49,15 @@ private은 '_'로 시작
 * 잘못된 예
 ```
 // 숫자, 문자, 불린
-var cat = "rusian blue";
-var age = 6;
-var neutralization = true;
+var CAT = "rusian blue";
+var Age = 6;
+var Neutralization = true;
 
+// 배열
+var title = ["Dark Soul", "Monster Hunter"];
+
+// 정규식
+var reNumber = /[0-9]/;
 ```
 
 * 올바른 예
@@ -61,6 +66,9 @@ var neutralization = true;
 var cat = "rusian blue";
 var age = 6;
 var neutralization = true;
+
+// 배열
+var titles = ["Dark Soul", "Monster Hunter"];
 
 // 정규식
 var regexNumber = /[0-9]/;
