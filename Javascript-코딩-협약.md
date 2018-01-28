@@ -52,10 +52,7 @@ private은 '_'로 시작
 var CAT = "rusian blue"; // 대문자 사용
 var Age = 6; //파스칼 케이스 사용
 var varNeutralization = true; // 예약어 사용
-
 var regex_number = /[0-9]/; // 언더바 사용
-
-
 ```
 
 * 올바른 예
@@ -65,8 +62,6 @@ var cat = "rusian blue";
 var age = 6;
 var neutralization = true;
 var regExNumber = /[0-9]/;
-
-
 ```
 
 **2.1.2 상수**
@@ -85,13 +80,11 @@ Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
 
 * 잘못된 예
 ```
-// 배열
-var title = ["Dark Soul", "Monster Hunter"]; // 변수명이 복수형이 아님
+var title = ["Dark Soul", "Monster Hunter"]; // 복수형이 아님
 ```
 
 * 올바른 예
 ```
-// 배열
 var titles = ["Dark Soul", "Monster Hunter"];
 ```
 
@@ -137,8 +130,10 @@ function Available(qty) {
 }
 
 function edit() {
-
+    document.getElementById("form_edit").submit();
 }
+
+document.getElementById("btn_edit").addEventListener("click", edit); // 이벤트 연결
 ```
 
 * 올바른 예
@@ -152,8 +147,10 @@ function isAvailable(qty) {
 }
 
 function onEdit() {
-
+    document.getElementById("form_edit").submit();
 }
+
+document.getElementById("btn_edit").addEventListener("click", onEdit); // 이벤트 연결
 
 function getName () {
 
