@@ -243,12 +243,12 @@ service.notice.view.pagination = {...};
 
 * 잘못된 예
 ```
-// [Bad] 개행
+// [Bad] var를 한 번만 사용하여 개행 선언 
 var foo,
     bar,
     quux;
 
-// [Bad] var를 한 번만 사용하여 선언
+// [Bad] var를 한 번만 사용하여 개행 선언 및 할당
 var foo = '',
     bar = '',
     quux = '';
@@ -277,7 +277,7 @@ var foo;
 var bar;
 var quux;
 
-// [Good] 변수 별 var 선언
+// [Good] 개별로 개행해서 선언 및 할당
 var foo = '';
 var bar = '';
 var quux = '';
@@ -292,7 +292,34 @@ var foo, bar, quux, item;
 
 **상수**
 
+* 예
+```
+Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
+```
+
 **배열**
+
+* 잘못된 예
+```
+// Good
+var emptyArr = [];
+var arr = [1, 2, 3, 4, 5];
+
+// Bad
+var emptyArr = new Array();
+var arr = new Array(1, 2, 3, 4, 5);
+```
+
+* 올바른 예
+```
+// Good
+var emptyArr = [];
+var arr = [1, 2, 3, 4, 5];
+
+// Bad
+var emptyArr = new Array();
+var arr = new Array(1, 2, 3, 4, 5);
+```
 
 **객체**
 
