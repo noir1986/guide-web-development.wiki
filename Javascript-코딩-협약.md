@@ -299,31 +299,43 @@ Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
 
 **배열**
 
+배열이나 객체를 선언할 때 생성자를 사용할 수도 있지만, 그보다는 리터럴 표기법을 사용하는 것이 가독성과 속도 면에서 좋다.
+리터럴 표기법은 간결하고 직관적이며, 실제로 자바스크립트 엔진은 리터럴 표기법에 맞게 최적화되어있다.
+
 * 잘못된 예
 ```
-// Good
-var emptyArr = [];
-var arr = [1, 2, 3, 4, 5];
-
-// Bad
+// [Bad]
 var emptyArr = new Array();
 var arr = new Array(1, 2, 3, 4, 5);
 ```
 
 * 올바른 예
 ```
-// Good
+// [Good]
 var emptyArr = [];
 var arr = [1, 2, 3, 4, 5];
-
-// Bad
-var emptyArr = new Array();
-var arr = new Array(1, 2, 3, 4, 5);
 ```
 
 **객체**
 
+* 잘못된 예
+```
+// [Bad]
+var emptyObj = new Object();
+var obj = new Object();
+```
+
+* 올바른 예
+```
+// [Good]
+var emptyObj = {};
+var obj = {1, 2, 3, 4, 5};
+```
+
 **함수**
+
+함수는 함수 선언식과 표현식을 사용하여 선언한다. 함수 표현식과 함수 생성자로 선언된 함수는 호이스팅 시 값이 할당되지 않는다. 
+선언 이전에 사용 시 오류가 발생하므로 함수는 사용 전에 선언해야 한다. 함수 선언문은 변수 선언문 다음에 온다.
 
 ### 3.3 문장의 종료
 
