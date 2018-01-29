@@ -57,7 +57,6 @@ var CAT = "rusian blue"; // 대문자 사용
 var Age = 6; //파스칼 케이스 사용
 var varNeutralization = true; // 예약어 사용
 var regex_number = /[0-9]/; // 언더바 사용
-
 var privateObjectName = "cat"; // Private 변수
 ```
 
@@ -68,7 +67,6 @@ var cat = "rusian blue";
 var age = 6;
 var neutralization = true;
 var regExNumber = /[0-9]/;
-
 var _objectName = "cat";
 ```
 
@@ -539,6 +537,74 @@ try {
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 9. 데이터형 확인
+
+암묵적 캐스팅으로 인한 혼동을 막기 위해 완전항등연산자인 ===, !== 만을 사용한다.
+
+### 9.1 문자열
+
+```
+typeof variable === 'string'
+
+// code-snippet.js 사용 시
+tui.util.isString(variable)
+```
+
+### 9.2 숫자
+```
+typeof variable === 'number'
+
+// code-snippet.js 사용 시
+tui.util.isNumber(variable)
+```
+
+### 9.3 불린
+```
+typeof variable === 'boolean'
+
+// code-snippet.js 사용 시
+tui.util.isBoolean(variable)
+```
+
+### 9.4 객체
+```
+typeof variable === 'object'
+
+// code-snippet.js 사용 시
+tui.util.isObject(variable)
+```
+
+### 9.5 배열
+```
+Array.isArray(arrayObject)
+
+// code-snippet.js 사용 시
+tui.util.isArray(variable)
+```
+
+### 9.6 Null
+```
+variable === null
+
+// code-snippet.js 사용 시
+tui.util.isNull(variable)
+```
+
+### 9.6 미할당 (Undefined)
+```
+typeof variable === 'undefined'
+variable === undefined
+
+// code-snippet.js 사용 시
+tui.util.isUndefined(variable)
+```
+
+### 9.7 엘리먼트 (node)
+```
+element.nodeType === 1
+
+// code-snippet.js 사용 시
+tui.util.isHTMLNode(element)
+```
 
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
