@@ -195,8 +195,8 @@ Javascript 코드를 작성할 때 다음과 같은 기본 규칙을 준수한�
 var author = "J. R. R. Tolkien";
 
 // Bad
-function sum(x, y) {
-   result = x + y;
+function title() {
+   result = "load of rings";
    return result;
 }
 ```
@@ -204,13 +204,11 @@ function sum(x, y) {
 * 올바른 예
 ```
 var global = {
-    author = "J. R. R. Tolkien";
-}
-
-// Good
-function sum(x, y) {
-    var result = x + y;
-    return result;
+    author = "J. R. R. Tolkien",
+    title = function () {
+        var result = "load of rings";
+        return result;
+    }
 }
 ```
 
