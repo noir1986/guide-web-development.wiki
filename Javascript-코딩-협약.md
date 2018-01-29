@@ -214,6 +214,24 @@ function sum(x, y) {
 }
 ```
 
+* 초기화
+```
+// NHN Ent.의 네임스페이스로 ne를 사용
+var ne = window.ne || {};
+
+// 그 하위에 서비스명을 2차 네임스페이스로 사용
+ne.serviceName = ne.serviceName || {};
+
+// 페이지별 또는 기능별 모듈명을 3차 네임스페이스로 사용
+ne.serviceName.util = {...};
+ne.serviceName.component = {...};
+ne.serviceName.model = {...};
+
+// 필요에 따라 4차, 5차 네임스페이스로 확장하여 사용
+ne.serviceName.view.layer = {...};
+ne.serviceName.view.painter = {...};
+```
+
 ### 3.2 선언과 할당
 
 **변수**
