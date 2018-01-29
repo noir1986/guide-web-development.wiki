@@ -391,6 +391,79 @@ var doSomething = function doSomething(param1, param2) {
 
 ## 7. 주석
 
+주석은 코드의 이해를 돕기 위한 보조문이다. 주석에는 한 줄 주석과 여러 줄 주석 두 가지가 있다. 주석은 설명하려는 구문에 맞춰 들여쓰기한다. 문장의 끝에 주석을 작성할 경우, 한 줄 주석을 사용하며 공백을 추가한다. [한 줄 주석]
+
+### 7.1 일반 주석 (단일 행)
+
+주석 표시 전후 공백
+
+```
+// Good
+function someFunction() {
+
+    // statement에 관한 주석
+    statements
+}
+
+// Bad - 들여쓰기 없음, 주석 전에 한 줄 띄기 없음
+function someFunction() {
+// statement에 관한 주석
+    statements
+}
+
+// Good
+var someValue += data1 + data2 - length; // 주석 표시 전후 공백
+
+// Bad
+var someValue += data1 + data2 - length;//주석 표시 전후 공백 없음
+
+// Bad
+var someValue += data1 + data2 - length; /* 여러 줄 주석 */
+```
+
+### 7.2 일반 주석 (복수 행) 
+
+여러 줄 주석을 작성할 때는 *의 들여쓰기를 맞춘다. 주석의 첫 줄과 마지막 줄은 비워둔다.
+
+```
+// Good
+/*
+ * '*' 표시의 정렬을 맞춘다.
+ */
+ 
+// Bad
+/*
+* '*' 표시의 정렬이 맞지 않는다.
+*/
+
+// Bad - 주석의 첫줄에 문장이 옴
+...
+/* var foo = '';
+ * var bar = '';
+*var quux;
+ */
+```
+
+### 7.3 코드 주석 
+
+한 줄 주석을 사용한다.
+
+```
+// Good - 한 줄 주석 사용
+...
+// var foo = '';
+// var bar = '';
+// var quux;
+
+// Bad - 여러 줄 주석을 사용
+...
+/*
+ * var foo = '';
+ * var bar = '';
+ * var quux;
+ */
+```
+
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 8. 블록 구문
@@ -674,10 +747,20 @@ if (!variable) ...
 
 * 잘못된 예
 ```
+// [Bad](1) 배열인가?
+if (array.length > 0) ...
+
+// [Bad](2) 빈 배열인가?
+if (array.length === 0) ...
 ```
 
 * 올바른 예
 ```
+// [Good](1) 배열인가?
+if (array.length) ...
+
+// [Good](2) 빈 배열인가?
+if (!array.length) ...
 ```
 
 ### 10.5 객체
@@ -693,6 +776,61 @@ if (!variable) ...
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 11. 반환
+
+특정 값을 반환해야 하는 경우, 함수의 맨 마지막에서 한 번만 return 한다. 단, 예외 처리로 빠져나가기 위해 사용하는 return;은 제외한다. 함수 내에서 if 문이 여러 번 호출되면, 함수로 분리해야 한다. 부득이한 경우에만 이 규칙을 적용한다.
+
+```
+// Good
+function getResult() {
+    var resultData;
+    ...
+
+    if (condition) {
+        ...
+        resultData = someDataInTrue;
+    } else {
+        ...
+        resultData = someDataInFalse;
+    }
+
+    return resultData;
+}
+
+// Allow
+function foo(isValid) {
+    ...
+    // 예외처리로 바로 빠져나감
+    if (!isValid) {
+        return;
+    }
+    ...
+    
+    return someDataInTrue;
+}
+
+// Allow
+function foo(isValid) {
+    ...
+    // 예외처리로 바로 빠져나감
+    if (!isValid) {
+        return;
+    }
+    ...
+    
+    return someDataInTrue;
+}
+
+// Bad
+function getResult() {
+    ...
+    if (condition) {
+        ...
+        return someDataInTrue;
+    }
+    ...
+    return someDataInFalse;
+}
+```
 
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
