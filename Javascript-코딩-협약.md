@@ -190,6 +190,30 @@ Javascript 코드를 작성할 때 다음과 같은 기본 규칙을 준수한�
 
 네임스페이스를 사용하여 전역변수를 최소화하며 암묵적인 전역 변수는 절대로 사용하지 않는다.
 
+* 잘못된 예
+```
+var author = "J. R. R. Tolkien";
+
+// Bad
+function sum(x, y) {
+   result = x + y;
+   return result;
+}
+```
+
+* 올바른 예
+```
+var global = {
+    author = "J. R. R. Tolkien";
+}
+
+// Good
+function sum(x, y) {
+    var result = x + y;
+    return result;
+}
+```
+
 ### 3.2 선언과 할당
 
 **변수**
