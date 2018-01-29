@@ -216,20 +216,20 @@ function sum(x, y) {
 
 * 초기화
 ```
-// NHN Ent.의 네임스페이스로 ne를 사용
-var ne = window.ne || {};
+// 1차 네임스페이스 사용
+var service = window.service || {};
 
-// 그 하위에 서비스명을 2차 네임스페이스로 사용
-ne.serviceName = ne.serviceName || {};
+// 그 하위에 서비스명을 2차 네임스페이스 사용
+service.notice = service.notice || {};
 
-// 페이지별 또는 기능별 모듈명을 3차 네임스페이스로 사용
-ne.serviceName.util = {...};
-ne.serviceName.component = {...};
-ne.serviceName.model = {...};
+// 페이지별 또는 기능별 모듈명을 3차 네임스페이스 사용
+service.notice.util = {...};
+service.notice.component = {...};
+service.notice.model = {...};
 
 // 필요에 따라 4차, 5차 네임스페이스로 확장하여 사용
-ne.serviceName.view.layer = {...};
-ne.serviceName.view.painter = {...};
+service.notice.view.button = {...};
+service.notice.view.pagination = {...};
 ```
 
 ### 3.2 선언과 할당
