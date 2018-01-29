@@ -474,6 +474,47 @@ var someValue += data1 + data2 - length; // 데이터 + 데이터 + 길이
 
 ```
 
+### 7.4 전역, 네임스페이스, 클래스, 함수 주석 (jsDoc)
+```
+/**
+* @fileoverview 공통 라이브러리
+* @author NoiR
+* @version 1.0
+* @since 2018.01.29
+*/
+
+/**
+* 암호화 네임스페이스
+* @namespace $cryptography 네임스페이스에는 암호화 위한 클래스가 포함되어 있습니다.
+* 이 네임스페이스에는 AES, BASE65, UTF-8, MD5등을 암호화, 인코딩 클래스가 포함되어 있습니다.
+*/
+var $cryptography = $cryptography || {};
+
+/**
+* AES(Advanced Encryption Standard) 클래스
+* @class 고급 암호화/복호화 클래스
+* 양방향 암호화
+*/
+$cryptography.aes = (function(){
+    var _box = [];    
+    var _con = [];
+
+    return {
+        /**
+        * 열쇠
+        * @function
+        * @author 박지훈
+        * @param {String} input 입력 값
+        * @param {String} w 최대값
+        * @returns {String} 암호화된 문자열
+        * @type String
+        */
+        cipher: function ( input, w ) {
+        }
+    }
+})();
+```
+
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 8. 블록 구문
