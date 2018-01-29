@@ -501,6 +501,61 @@ for (const prop in object) {
 for(var prop in object) someIterativeFn();
 ```
 
+### 8.3 while
+
+```
+// Good
+while (condition) {
+    ...
+}
+
+// Bad
+while(condition) iterating += 1;
+
+// Good
+do {
+    ...
+} while (condition);
+
+// Bad
+do statement while(condition)
+```
+
+### 8.4 switch
+
+```
+// Good
+switch (value) {
+    case 1:
+        /* falls through */
+
+    case 2:
+        doSomething();
+        break;
+
+    case 3:
+        return true;
+
+    default:
+        throw new Error('This shouldn\'t happen.');
+}
+
+// Good - no-default 주석
+switch (value) {
+    case 1:
+        /*falls through*/
+
+    case 2:
+        doSomething();
+        break;
+
+    case 3:
+        return true;
+
+    // no default
+}
+```
+
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 9. 데이터형 확인
