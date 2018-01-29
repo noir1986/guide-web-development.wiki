@@ -337,6 +337,35 @@ var obj = {1, 2, 3, 4, 5};
 함수는 함수 선언식과 표현식을 사용하여 선언한다. 함수 표현식과 함수 생성자로 선언된 함수는 호이스팅 시 값이 할당되지 않는다. 
 선언 이전에 사용 시 오류가 발생하므로 함수는 사용 전에 선언해야 한다. 함수 선언문은 변수 선언문 다음에 온다.
 
+* 잘못된 예
+```
+// [Bad] 함수 생성자 사용
+var doSomething = new Function('param1', 'param2', 'return param1 + param2;');
+```
+
+* 올바른 예
+```
+// [Good](1)
+function doSomething(param1, param2) {
+    return param1 + param2;
+}
+
+// [Good](2)
+var doSomething = function(param1, param2) {
+    return param1 + param2;
+};
+
+// [Good](3) 이름있는 함수 표현식
+var doSomething = function doSomething(param1, param2) {
+    return param1 + param2;
+};
+
+// [Good](4) - IIEF
+(function() {
+    ...
+})();
+```
+
 ### 3.3 문장의 종료
 
 한 줄에 하나의 문장만 허용하며, 문장의 종료 시에는 반드시 세미콜론(;)을 사용한다.
