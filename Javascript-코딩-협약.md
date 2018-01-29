@@ -598,7 +598,7 @@ variable === undefined
 tui.util.isUndefined(variable)
 ```
 
-### 9.7 엘리먼트 (node)
+### 9.7 요소 (Element)
 ```
 element.nodeType === 1
 
@@ -614,13 +614,63 @@ tui.util.isHTMLNode(element)
 
 * 잘못된 예
 ```
+// [Bad](1) 값이 있는가?
+if (string !== "") ...
+
+// [Bad](2) 값이 비어 있는가?
+if (string === '') ...
 ```
 
 * 올바른 예
 ```
+// [Good](1) 값이 있는가?
+if (string) ...
+
+// [Good](2) 값이 비어 있는가?
+if (!string) ...
 ```
 
-### 10.2 배열
+### 10.2 숫자
+
+* 잘못된 예
+```
+// [Bad](1) 값이 있는가?
+if (number !== 0) ...
+
+// [Bad](2) 값이 비어 있는가?
+if (number === 0) ...
+```
+
+* 올바른 예
+```
+// [Good](1) 값이 있는가?
+if (number ) ...
+
+// [Good](2) 값이 비어 있는가?
+if (!number ) ...
+```
+
+### 10.3 참거짓
+
+* 잘못된 예
+```
+// [Bad](1) 참조변수가 참(true)인가?
+if (variable === true) ...
+
+// [Bad](2) 참조변수가 거짓(false)인가?
+if (variable === false) ...
+```
+
+* 올바른 예
+```
+// [Good](1) 참조변수가 참(true)인가?
+if (variable) ...
+
+// [Good](2) 참조변수가 거짓(false)인가?
+if (!variable) ...
+```
+
+### 10.4 배열
 
 * 잘못된 예
 ```
@@ -630,7 +680,7 @@ tui.util.isHTMLNode(element)
 ```
 ```
 
-### 10.3 객체
+### 10.5 객체
 
 * 잘못된 예
 ```
