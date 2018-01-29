@@ -290,7 +290,6 @@ var foo, bar, quux, item;
 
 **상수**
 
-* 예
 ```
 Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
 ```
@@ -397,50 +396,56 @@ var doSomething = function doSomething(param1, param2) {
 
 주석 표시 전후 공백
 
+* 잘못된 예
 ```
-// Good
-function someFunction() {
-
-    // statement에 관한 주석
-    statements
-}
-
-// Bad - 들여쓰기 없음, 주석 전에 한 줄 띄기 없음
+// [Bad](1) 들여쓰기 없음, 주석 전에 한 줄 띄기 없음
 function someFunction() {
 // statement에 관한 주석
     statements
 }
 
-// Good
-var someValue += data1 + data2 - length; // 주석 표시 전후 공백
+// [Bad](2) 주석 표시 전후 공백 없음
+var someValue += data1 + data2 - length;//데이터 + 데이터 + 길이
 
-// Bad
-var someValue += data1 + data2 - length;//주석 표시 전후 공백 없음
+// [Bad](2) 여러 줄 주석 사용
+var someValue += data1 + data2 - length; /* 데이터 + 데이터 + 길이 */
+```
 
-// Bad
-var someValue += data1 + data2 - length; /* 여러 줄 주석 */
+* 올바른 예
+```
+// [Good](1)
+function someFunction() {
+    // statement에 관한 주석
+    statements
+}
+
+// [Good](2)
+var someValue += data1 + data2 - length; // 데이터 + 데이터 + 길이
 ```
 
 ### 7.2 일반 주석 (복수 행) 
 
 여러 줄 주석을 작성할 때는 *의 들여쓰기를 맞춘다. 주석의 첫 줄과 마지막 줄은 비워둔다.
 
+* 잘못된 예
 ```
-// Good
-/*
- * '*' 표시의 정렬을 맞춘다.
- */
- 
-// Bad
+// [Bad] "*" 표시의 정렬이 맞지 않는다.
 /*
 * '*' 표시의 정렬이 맞지 않는다.
 */
 
-// Bad - 주석의 첫줄에 문장이 옴
-...
+// [Bad] 주석의 첫줄에 문장이 옴
 /* var foo = '';
  * var bar = '';
 *var quux;
+ */
+```
+
+* 올바른 예
+```
+// [Good](1) "*" 표시의 정렬을 맞춘다.
+/*
+ * '*' 표시의 정렬을 맞춘다.
  */
 ```
 
@@ -448,20 +453,25 @@ var someValue += data1 + data2 - length; /* 여러 줄 주석 */
 
 한 줄 주석을 사용한다.
 
+* 올바른 예
 ```
-// Good - 한 줄 주석 사용
-...
-// var foo = '';
-// var bar = '';
-// var quux;
-
-// Bad - 여러 줄 주석을 사용
+// [Bad] 여러 줄 주석을 사용
 ...
 /*
  * var foo = '';
  * var bar = '';
  * var quux;
  */
+```
+
+* 올바른 예
+```
+// [Good] 한 줄 주석 사용
+...
+// var foo = '';
+// var bar = '';
+// var quux;
+
 ```
 
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
@@ -577,7 +587,6 @@ do {
 
 ### 8.4 switch-case
 
-* 예
 ```
 // [Good]
 switch (value) {
@@ -595,7 +604,6 @@ switch (value) {
 
 ### 8.5 try-catch-finally
 
-* 예
 ```
 // [Good]
 try {
