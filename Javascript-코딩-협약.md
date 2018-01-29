@@ -401,158 +401,138 @@ if, for, while, try 등 블럭 구문을 사용할 때에는 반드시 개행하
 키워드와 조건문 사이에 빈 칸을 사용하고, 괄호로 블럭의 시작과 끝을 명확히 정의하고, 줄 바꿈하여 사용한다.
 한 줄짜리 블럭일 경우 {}를 생략할 수 있지만, 이는 코드 구조를 애매하게 만들며 당장은 라인 두 줄을 줄일 수 있겠지만 이후 오류 발생 확률이 높은 잠재적 위험 요소가 된다.
 
-### 8.1 if 
+### 8.1 if, if-else
 
 * 잘못된 예
 ```
-// Good
-if (condition) {
-    ...
-}
-
-// Bad - {} 생략, 개행 없음
+// [Bad] {} 생략, 개행 없음
 if(condition) doSomething();
 
-// Good
-if (condition) {
-    ...
-} else {
-    ...
-}
-
-// Bad - {} 생략, 개행 없음
+// [Bad] {} 생략, 개행 없음
 if (condition) doSomething();
 else doAnything();
 ```
 
 * 올바른 예
 ```
-// Good
+// [Good]
 if (condition) {
     ...
 }
 
-// Bad - {} 생략, 개행 없음
-if(condition) doSomething();
-
-// Good
+// [Good]
 if (condition) {
     ...
 } else {
     ...
 }
-
-// Bad - {} 생략, 개행 없음
-if (condition) doSomething();
-else doAnything();
 ```
 
-### 8.2 for
+### 8.2 for, for-in
 
+* 잘못된 예
 ```
-// Good(1) - ES5
+// [Bad](1) 키워드 사이 띄어쓰기 없음, {} 없음, 개행 안 함
+var i = 0;
+for(;i<100;i+=1) someIterativeFn();
+
+// [Bad](2) 키워드 사이 띄어쓰기 없음, {} 없음, 개행 안 함
+for(var prop in object) someIterativeFn();
+```
+
+* 올바른 예
+```
+// [Good](1) ES5
 var length = 100;
 var i;
-for (i = 0; i < length; i += 1) {
+
+for (i = 0; i < length; i ++) {
     ...
 }
 
-// Good(2) - ES5
+// [Good](2) ES5
 var i = 0;
 var length = 100;
-for (; i < length; i += 1) {
+
+for (; i < length; i ++) {
     ...
 }
 
-// Good(3) - ES6
+// Good(3) ES6
 const length = 100;
+
 for (let i = 0; i < length; i += 1) {
     ...
 }
 
-// Bad(2) - 키워드 사이 띄어쓰기 없음, {} 없음, 개행 안 함
-var i = 0;
-for(;i<100;i+=1) someIterativeFn();
-[for-in]
-
-// Good - ES5
+// [Good](1) for-in ES5
 var prop;
+
 for (prop in object) {
     ...
 }
 
-// Better - for-in 문 안에서 hasOwnProperty 조건 검사 수행
-// ES5
-var prop;
-for (prop in object) {
-    if (object.hasOwnProperty(prop) {
-        ...
-    }
-}
-
-// ES6
+// [Good](2) for-in ES6
 for (const prop in object) {
     if (object.hasOwnProperty(prop)) {
         ...
     }
 }
-
-// Bad - 키워드 사이 띄어쓰기 없음, {} 없음, 개행 안 함
-for(var prop in object) someIterativeFn();
 ```
 
-### 8.3 while
+### 8.3 while, do-while
 
+* 잘못된 예
 ```
-// Good
+// [Bad] while
+while(condition) iterating += 1;
+
+// [Bad] do-while
+do statement while(condition)
+```
+
+* 올바른 예
+```
+// [Good] while
 while (condition) {
     ...
 }
 
-// Bad
-while(condition) iterating += 1;
-
-// Good
+// [Good] do-while
 do {
     ...
 } while (condition);
-
-// Bad
-do statement while(condition)
 ```
 
-### 8.4 switch
+### 8.4 switch-case
 
+* 예
 ```
-// Good
+// [Good]
 switch (value) {
     case 1:
         /* falls through */
-
     case 2:
         doSomething();
         break;
-
     case 3:
         return true;
-
     default:
         throw new Error('This shouldn\'t happen.');
 }
+```
 
-// Good - no-default 주석
-switch (value) {
-    case 1:
-        /*falls through*/
+### 8.5 try-catch-finally
 
-    case 2:
-        doSomething();
-        break;
-
-    case 3:
-        return true;
-
-    // no default
+* 예
+```
+// [Good]
+try {
+    ...
+} catch(exception) {
+    ...
+} finally {
+    ...
 }
 ```
 
