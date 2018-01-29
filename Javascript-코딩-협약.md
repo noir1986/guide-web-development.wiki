@@ -540,7 +540,7 @@ try {
 
 암묵적 캐스팅으로 인한 혼동을 막기 위해 완전항등연산자인 ===, !== 만을 사용한다.
 
-### 9.1 문자열
+### 9.1 문자열 (String)
 
 ```
 typeof variable === 'string'
@@ -549,7 +549,7 @@ typeof variable === 'string'
 tui.util.isString(variable)
 ```
 
-### 9.2 숫자
+### 9.2 숫자 (Number)
 ```
 typeof variable === 'number'
 
@@ -557,7 +557,7 @@ typeof variable === 'number'
 tui.util.isNumber(variable)
 ```
 
-### 9.3 불린
+### 9.3 참거짓 (Boolean)
 ```
 typeof variable === 'boolean'
 
@@ -565,7 +565,7 @@ typeof variable === 'boolean'
 tui.util.isBoolean(variable)
 ```
 
-### 9.4 객체
+### 9.4 객체 (Object)
 ```
 typeof variable === 'object'
 
@@ -573,7 +573,7 @@ typeof variable === 'object'
 tui.util.isObject(variable)
 ```
 
-### 9.5 배열
+### 9.5 배열 (Array)
 ```
 Array.isArray(arrayObject)
 
@@ -581,7 +581,7 @@ Array.isArray(arrayObject)
 tui.util.isArray(variable)
 ```
 
-### 9.6 Null
+### 9.6 값 없음 (Null)
 ```
 variable === null
 
@@ -609,6 +609,36 @@ tui.util.isHTMLNode(element)
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 10. 조건 확인
+
+### 10.1 문자열
+
+* 잘못된 예
+```
+```
+
+* 올바른 예
+```
+```
+
+### 10.2 배열
+
+* 잘못된 예
+```
+```
+
+* 올바른 예
+```
+```
+
+### 10.3 객체
+
+* 잘못된 예
+```
+```
+
+* 올바른 예
+```
+```
 
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
