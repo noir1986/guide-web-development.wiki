@@ -252,6 +252,19 @@ var foo,
 var foo = '',
     bar = '',
     quux = '';
+
+// [Bad] 그룹화 없음
+var foo;
+var bar;
+var qux;
+var i = 0;
+var j = 0;
+var len = this._array.length;
+var len2 = this._array2.length;
+var item;
+
+// [Bad] 그룹화 없음
+var i = 0, length = ary.length, j, k;
 ```
 
 * 올바른 예
@@ -268,6 +281,13 @@ var quux;
 var foo = '';
 var bar = '';
 var quux = '';
+
+// [Good] 그룹화
+var i = 0;
+var j = 0;
+var len = this._array.length;
+var len2 = this._array2.length;
+var foo, bar, quux, item;
 ```
 
 **상수**
