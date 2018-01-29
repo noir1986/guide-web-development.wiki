@@ -53,6 +53,8 @@ var CAT = "rusian blue"; // 대문자 사용
 var Age = 6; //파스칼 케이스 사용
 var varNeutralization = true; // 예약어 사용
 var regex_number = /[0-9]/; // 언더바 사용
+
+var privateObjectName = "cat"; // Private 변수
 ```
 
 * 올바른 예
@@ -62,6 +64,8 @@ var cat = "rusian blue";
 var age = 6;
 var neutralization = true;
 var regExNumber = /[0-9]/;
+
+var _objectName = "cat";
 ```
 
 **2.1.2 상수**
@@ -120,15 +124,26 @@ var jsonOrder = {
 
 * 잘못된 예
 ```
-//
+// 값을 검증하는 함수
 function Available(qty) {
-    if ( qty ) {
+    if ( !qty ) {
         return false;   
     } else {
         return true;
     }
 }
 
+// 반환형 함수
+function iAm() {
+    return "Iron Man";
+}
+
+// 실행형 함수
+function firstAvenger() {
+    document.getElementById("text_hero").value = "Captin America";   
+}
+
+// 이벤트 함수
 function edit() {
     document.getElementById("form_edit").submit();
 }
@@ -138,27 +153,31 @@ document.getElementById("btn_edit").addEventListener("click", edit); // 이벤�
 
 * 올바른 예
 ```
+// 값을 검증하는 함수
 function isAvailable(qty) {
-    if ( qty ) {
+    if ( !qty ) {
         return false;   
     } else {
         return true;
     }
 }
 
+// 반환형 함수
+function getIAm() {
+    return "Iron Man";
+}
+
+// 실행형 함수
+function setFirstAvenger() {
+    document.getElementById("text_hero").value = "Captin America";   
+}
+
+// 이벤트 함수
 function onEdit() {
     document.getElementById("form_edit").submit();
 }
 
 document.getElementById("btn_edit").addEventListener("click", onEdit); // 이벤트 연결
-
-function getName () {
-
-}
-
-function setName () {
-
-}
 ```
 
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
