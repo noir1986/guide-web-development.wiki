@@ -21,6 +21,16 @@
 
 ### 1.5 함수 (Function) `ES5` `ES6`
 
+** 1.5.1 익명 함수**
+
+** 1.5.2 내장 함수**
+
+** 1.5.3 콜백 함수**
+
+> **참고**<br>
+> 호이스팅(hoisting) 이란<br>
+> 인터프린터가 자바스크립트 코드를 해석함에 있어서 Global 영역의 선언된 코드블럭을 최상의 Scope로 끌어올리는 것을 호이스팅이라 한다.
+
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 2. 네이밍
