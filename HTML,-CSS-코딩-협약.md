@@ -182,7 +182,7 @@ Javascript를 사용하되 태그에 inline방식으로 사용하는 이벤트 �
 <pre><code>&lt;input type="text" id="user_id" name="user_id" onfocus="this.className='focus'"&gt;</code></pre>
 
 * 올바른 예
-```html
+```html, css
 <input type="text" id="user_id" name="user_id" class="focus">
 ...
 <script>
