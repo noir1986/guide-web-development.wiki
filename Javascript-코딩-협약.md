@@ -8,7 +8,7 @@
 * [1. 용어](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#1-%EC%9A%A9%EC%96%B4)
 * [2. 네이밍](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#2-%EB%84%A4%EC%9D%B4%EB%B0%8D)
 * [3. 기본 규칙](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#3-%EA%B8%B0%EB%B3%B8-%EA%B7%9C%EC%B9%99)
-* [4. 들여쓰기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#3-%EA%B8%B0%EB%B3%B8-%EA%B7%9C%EC%B9%99)
+* [4. 들여쓰기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#4-%EB%93%A4%EC%97%AC%EC%93%B0%EA%B8%B0)
 * [5. 빈줄](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#3-%EA%B8%B0%EB%B3%B8-%EA%B7%9C%EC%B9%99)
 * [6. 인코딩](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#3-%EA%B8%B0%EB%B3%B8-%EA%B7%9C%EC%B9%99)
 * [7. 주석](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#7-%EC%A3%BC%EC%84%9D)
