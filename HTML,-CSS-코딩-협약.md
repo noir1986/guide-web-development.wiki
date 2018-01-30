@@ -1014,7 +1014,7 @@ HTML의 개별 요소에 style 속성을 이용하여 스타일을 선언하는 
 
 ### 4.14 초기파일
 
-```
+```css
 @charset "utf-8";
 
 /* Normalize */
