@@ -13,13 +13,13 @@
 
 ### 1.1 변수 (Variable) `ES5` `ES6`
 
-### 1.2 상수 (Constant)
+### 1.2 상수 (Constant) `ES5` `ES6`
 
-### 1.3 배열 (Array)
+### 1.3 배열 (Array) `ES5` `ES6`
 
-### 1.4 객체 (Object)
+### 1.4 객체 (Object) `ES5` `ES6`
 
-### 1.5 함수 (Function)
+### 1.5 함수 (Function) `ES5` `ES6`
 
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
