@@ -21,11 +21,11 @@
 
 ### 1.5 함수 (Function) `ES5` `ES6`
 
-** 1.5.1 익명 함수**
+**1.5.1 익명 함수**
 
-** 1.5.2 내장 함수**
+**1.5.2 내장 함수**
 
-** 1.5.3 콜백 함수**
+**1.5.3 콜백 함수**
 
 > **참고**<br>
 > 호이스팅(hoisting) 이란<br>
@@ -83,31 +83,31 @@ var _objectName = "cat";
 **2.1.2 상수**
 
 * 잘못된 예
-```
-Const apiKey = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1"; // 카멜 케이스 사용
+```javascript
+const apiKey = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1"; // 카멜 케이스 사용
 ```
 
 * 올바른 예
-```
-Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
+```javascript
+const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
 ```
 
 **2.1.3 배열**
 
 * 잘못된 예
-```
+```javascript
 var title = ["Dark Soul", "Monster Hunter"]; // 복수형이 아님
 ```
 
 * 올바른 예
-```
+```javascript
 var titles = ["Dark Soul", "Monster Hunter"];
 ```
 
 **2.1.4 객체**
 
 * 잘못된 예
-```
+```javascript
 // html 요소
 var header = document.getElementById("header");
 
@@ -120,7 +120,7 @@ var order = {
 ```
 
 * 올바른 예
-```
+```javascript
 // html 요소
 var elHeader = document.getElementById("header");
 
@@ -135,7 +135,7 @@ var jsonOrder = {
 **2.1.5 함수**
 
 * 잘못된 예
-```
+```javascript
 // 값을 검증하는 함수
 function Available(qty) {
     if ( !qty ) {
@@ -164,7 +164,7 @@ document.getElementById("btn_edit").addEventListener("click", edit); // 이벤�
 ```
 
 * 올바른 예
-```
+```javascript
 // 값을 검증하는 함수
 function isAvailable(qty) {
     if ( !qty ) {
@@ -203,7 +203,7 @@ Javascript 코드를 작성할 때 다음과 같은 기본 규칙을 준수한�
 네임스페이스를 사용하여 전역변수를 최소화하며 암묵적인 전역 변수는 절대로 사용하지 않는다.
 
 * 잘못된 예
-```
+```javascript
 var author = "J. R. R. Tolkien";
 
 // Bad
@@ -214,7 +214,7 @@ function title() {
 ```
 
 * 올바른 예
-```
+```javascript
 var global = {
     author = "J. R. R. Tolkien",
     title = function () {
@@ -225,7 +225,7 @@ var global = {
 ```
 
 * 초기화
-```
+```javascript
 // 1차 네임스페이스 사용
 var service = window.service || {};
 
@@ -250,7 +250,7 @@ service.notice.view.pagination = {...};
 변수는 var 키워드와 함께 선언되어 하며, 이와 동시에 할당(초기화)하는 것을 원칙으로 한다.
 
 * 잘못된 예
-```
+```javascript
 // [Bad] var를 한 번만 사용하여 개행 선언 
 var foo,
     bar,
@@ -276,7 +276,7 @@ var i = 0, length = ary.length, j, k;
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good] 선언만 하는 변수, 한 줄로 연결하여 선언
 var foo, bar, quux;
 
@@ -300,8 +300,8 @@ var foo, bar, quux, item;
 
 **상수**
 
-```
-Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
+```javascript
+const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
 ```
 
 **배열**
@@ -310,14 +310,14 @@ Const API_KEY = "794DBC9F-9743-479A-B5FF-E2A23AA1A8D1";
 리터럴 표기법은 간결하고 직관적이며, 실제로 자바스크립트 엔진은 리터럴 표기법에 맞게 최적화되어있다.
 
 * 잘못된 예
-```
+```javascript
 // [Bad]
 var emptyArr = new Array();
 var arr = new Array(1, 2, 3, 4, 5);
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good]
 var emptyArr = [];
 var arr = [1, 2, 3, 4, 5];
@@ -326,14 +326,14 @@ var arr = [1, 2, 3, 4, 5];
 **객체**
 
 * 잘못된 예
-```
+```javascript
 // [Bad]
 var emptyObj = new Object();
 var obj = new Object();
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good]
 var emptyObj = {};
 var obj = {1, 2, 3, 4, 5};
@@ -345,13 +345,13 @@ var obj = {1, 2, 3, 4, 5};
 선언 이전에 사용 시 오류가 발생하므로 함수는 사용 전에 선언해야 한다. 함수 선언문은 변수 선언문 다음에 온다.
 
 * 잘못된 예
-```
+```javascript
 // [Bad] 함수 생성자 사용
 var doSomething = new Function('param1', 'param2', 'return param1 + param2;');
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good](1)
 function doSomething(param1, param2) {
     return param1 + param2;
@@ -407,7 +407,7 @@ var doSomething = function doSomething(param1, param2) {
 주석 표시 전후 공백
 
 * 잘못된 예
-```
+```javascript
 // [Bad](1) 들여쓰기 없음, 주석 전에 한 줄 띄기 없음
 function someFunction() {
 // statement에 관한 주석
@@ -422,7 +422,7 @@ var someValue += data1 + data2 - length; /* 데이터 + 데이터 + 길이 */
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good](1)
 function someFunction() {
     // statement에 관한 주석
@@ -438,7 +438,7 @@ var someValue += data1 + data2 - length; // 데이터 + 데이터 + 길이
 여러 줄 주석을 작성할 때는 *의 들여쓰기를 맞춘다. 주석의 첫 줄과 마지막 줄은 비워둔다.
 
 * 잘못된 예
-```
+```javascript
 // [Bad] "*" 표시의 정렬이 맞지 않는다.
 /*
 * '*' 표시의 정렬이 맞지 않는다.
@@ -464,7 +464,7 @@ var someValue += data1 + data2 - length; // 데이터 + 데이터 + 길이
 한 줄 주석을 사용한다.
 
 * 올바른 예
-```
+```javascript
 // [Bad] 여러 줄 주석을 사용
 ...
 /*
@@ -475,7 +475,7 @@ var someValue += data1 + data2 - length; // 데이터 + 데이터 + 길이
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good] 한 줄 주석 사용
 ...
 // var foo = '';
@@ -485,7 +485,7 @@ var someValue += data1 + data2 - length; // 데이터 + 데이터 + 길이
 ```
 
 ### 7.4 전역, 네임스페이스, 클래스, 함수 주석 (jsDoc)
-```
+```javascript
 /**
 * @fileoverview 공통 라이브러리
 * @author NoiR
@@ -548,7 +548,7 @@ if, for, while, try 등 블럭 구문을 사용할 때에는 반드시 개행하
 ### 8.1 if, if-else
 
 * 잘못된 예
-```
+```javascript
 // [Bad] {} 생략, 개행 없음
 if(condition) doSomething();
 
@@ -558,7 +558,7 @@ else doAnything();
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good]
 if (condition) {
     ...
@@ -575,7 +575,7 @@ if (condition) {
 ### 8.2 for, for-in
 
 * 잘못된 예
-```
+```javascript
 // [Bad](1) 키워드 사이 띄어쓰기 없음, {} 없음, 개행 안 함
 var i = 0;
 for(;i<100;i+=1) someIterativeFn();
@@ -585,7 +585,7 @@ for(var prop in object) someIterativeFn();
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good](1) ES5
 var length = 100;
 var i;
@@ -627,7 +627,7 @@ for (const prop in object) {
 ### 8.3 while, do-while
 
 * 잘못된 예
-```
+```javascript
 // [Bad] while
 while(condition) iterating += 1;
 
@@ -636,7 +636,7 @@ do statement while(condition)
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good] while
 while (condition) {
     ...
@@ -650,7 +650,7 @@ do {
 
 ### 8.4 switch-case
 
-```
+```javascript
 // [Good]
 switch (value) {
     case 1:
@@ -667,7 +667,7 @@ switch (value) {
 
 ### 8.5 try-catch-finally
 
-```
+```javascript
 // [Good]
 try {
     ...
@@ -686,7 +686,7 @@ try {
 
 ### 9.1 문자열 (String)
 
-```
+```javascript
 typeof variable === 'string'
 
 // code-snippet.js 사용 시
@@ -694,7 +694,8 @@ tui.util.isString(variable)
 ```
 
 ### 9.2 숫자 (Number)
-```
+
+```javascript
 typeof variable === 'number'
 
 // code-snippet.js 사용 시
@@ -702,7 +703,8 @@ tui.util.isNumber(variable)
 ```
 
 ### 9.3 참거짓 (Boolean)
-```
+
+```javascript
 typeof variable === 'boolean'
 
 // code-snippet.js 사용 시
@@ -710,7 +712,8 @@ tui.util.isBoolean(variable)
 ```
 
 ### 9.4 객체 (Object)
-```
+
+```javascript
 typeof variable === 'object'
 
 // code-snippet.js 사용 시
@@ -718,7 +721,8 @@ tui.util.isObject(variable)
 ```
 
 ### 9.5 배열 (Array)
-```
+
+```javascript
 Array.isArray(arrayObject)
 
 // code-snippet.js 사용 시
@@ -726,7 +730,8 @@ tui.util.isArray(variable)
 ```
 
 ### 9.6 값 없음 (Null)
-```
+
+```javascript
 variable === null
 
 // code-snippet.js 사용 시
@@ -734,7 +739,8 @@ tui.util.isNull(variable)
 ```
 
 ### 9.6 미할당 (Undefined)
-```
+
+```javascript
 typeof variable === 'undefined'
 variable === undefined
 
@@ -743,7 +749,8 @@ tui.util.isUndefined(variable)
 ```
 
 ### 9.7 요소 (Element)
-```
+
+```javascript
 element.nodeType === 1
 
 // code-snippet.js 사용 시
@@ -757,7 +764,7 @@ tui.util.isHTMLNode(element)
 ### 10.1 문자열
 
 * 잘못된 예
-```
+```javascript
 // [Bad](1) 값이 있는가?
 if (string !== "") ...
 
@@ -766,7 +773,7 @@ if (string === '') ...
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good](1) 값이 있는가?
 if (string) ...
 
@@ -777,7 +784,7 @@ if (!string) ...
 ### 10.2 숫자
 
 * 잘못된 예
-```
+```javascript
 // [Bad](1) 값이 있는가?
 if (number !== 0) ...
 
@@ -786,7 +793,7 @@ if (number === 0) ...
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good](1) 값이 있는가?
 if (number ) ...
 
@@ -797,7 +804,7 @@ if (!number ) ...
 ### 10.3 참거짓
 
 * 잘못된 예
-```
+```javascript
 // [Bad](1) 참조변수가 참(true)인가?
 if (variable === true) ...
 
@@ -806,7 +813,7 @@ if (variable === false) ...
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good](1) 참조변수가 참(true)인가?
 if (variable) ...
 
@@ -817,7 +824,7 @@ if (!variable) ...
 ### 10.4 배열
 
 * 잘못된 예
-```
+```javascript
 // [Bad](1) 배열인가?
 if (array.length > 0) ...
 
@@ -826,7 +833,7 @@ if (array.length === 0) ...
 ```
 
 * 올바른 예
-```
+```javascript
 // [Good](1) 배열인가?
 if (array.length) ...
 
@@ -850,7 +857,7 @@ if (!array.length) ...
 
 특정 값을 반환해야 하는 경우, 함수의 맨 마지막에서 한 번만 return 한다. 단, 예외 처리로 빠져나가기 위해 사용하는 return;은 제외한다. 함수 내에서 if 문이 여러 번 호출되면, 함수로 분리해야 한다. 부득이한 경우에만 이 규칙을 적용한다.
 
-```
+```javascript
 // Good
 function getResult() {
     var resultData;
