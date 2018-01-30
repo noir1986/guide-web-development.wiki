@@ -11,7 +11,7 @@
 * [4. 들여쓰기](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#3-%EA%B8%B0%EB%B3%B8-%EA%B7%9C%EC%B9%99)
 * [5. 빈줄](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#3-%EA%B8%B0%EB%B3%B8-%EA%B7%9C%EC%B9%99)
 * [6. 인코딩](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#3-%EA%B8%B0%EB%B3%B8-%EA%B7%9C%EC%B9%99)
-* [7. 주석](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#3-%EA%B8%B0%EB%B3%B8-%EA%B7%9C%EC%B9%99)
+* [7. 주석](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#7-%EC%A3%BC%EC%84%9D)
 * [8. 블록 구문](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#8-%EB%B8%94%EB%A1%9D-%EA%B5%AC%EB%AC%B8)
 * [9. 데이터형 확인](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#9-%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%98%95-%ED%99%95%EC%9D%B8)
 * [10. 조건 확인](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#10-%EC%A1%B0%EA%B1%B4-%ED%99%95%EC%9D%B8)
