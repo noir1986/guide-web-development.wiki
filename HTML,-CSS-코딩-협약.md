@@ -179,7 +179,9 @@ Javascript를 사용하되 태그에 inline방식으로 사용하는 이벤트 �
 (&lt;head&gt;태그 사이 또는 &lt;body&gt;태그 최하단에 선언할 수 있다)
 
 * 잘못된 예
-<pre><code>&lt;input type="text" id="user_id" name="user_id" onfocus="this.className='focus'"&gt;</code></pre>
+```html
+<input type="text" id="user_id" name="user_id" onfocus="this.className='focus'">
+```
 
 * 올바른 예
 ```html
@@ -204,7 +206,7 @@ document.getElementById("user_id").addEventListener("focus",function(e) {
 빈 줄의 간격은 1줄을 초과하지 않는다.
 
 * 잘못된 예
-```
+```html
 <div>내용</div>
 
 
@@ -212,7 +214,7 @@ document.getElementById("user_id").addEventListener("focus",function(e) {
 ```
 
 * 올바른 예
-```
+```html
 <div>내용</div>
 
 <div>내용2</div>
@@ -225,22 +227,22 @@ document.getElementById("user_id").addEventListener("focus",function(e) {
 HTML 문서는 반드시 DTD를 선언한다.
 
 * HTML5 (기본)
-```
+```html
 <!DOCTYPE html>
 ```
 
 * HTML 4.01 Transitional
-```
+```html
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 ```
 
 * XHTML 1.0 Transitional
-```
+```html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 ```
 
 * Quirks Mode
-```
+```html
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 ```
 
@@ -251,13 +253,13 @@ HTML 문서는 반드시 인코딩 정보를 선언한다. 인코딩 설정은 D
 
 * HTML5 (기본)
 
-```
+```html
 <meta charset="utf-8">
 ```
 
 * HTML 4.01 Transitional, XHTML 1.0 Transitional
 
-```
+```html
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
 ```
 
@@ -274,18 +276,18 @@ HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식�
 주석 기호와 주석 내용 사이에는 반드시 공백 한 칸이 있어야 하며 시작과 종료 주석의 주석 내용은 동일해야 한다.
 
 * 신규 주석 (단일 행)
-```
+```html
 <!-- 주석 내용 -->
 ```
 
 * 신규 주석 (복수 행)
-```
+```html
 <!-- 주석 내용 -->
 <!-- //주석 내용 -->
 ```
 
 * 추가 주석 (서비스명 + 팀 + 작성자 + 작성일)
-```
+```html
 <!-- [BBK DEV PJH 180119] 주석내용 -->
 
 <!-- [BBK DEV PJH 180120] 주석내용 -->
@@ -309,12 +311,12 @@ HTML 주석의 시작과 종료는 아래와 같이 표기하며, 기본 형식�
 | 6 | 이벤트 | onclick, onchange, onmouseover, onmouseout... | 
 
 * 잘못된 예
-```
+```html
 <input data-action="edit" type="text" title="사용자ID" style="width:100px" onclick="func()" id="user_id" class="input-text" name="user_id">
 ```
 
 * 올바른 예
-```
+```html
 <input type="text" id="user_id" class="input-text" name="user_id" title="사용자ID" data-action="edit" style="width:100px" onclick="func()">
 ```
 
@@ -326,12 +328,12 @@ class 속성은 선언하지 않는다.
 
 * HTML5 (기본)
 
-```
+```html
 <html lang="ko">
 ```
 
 * HTML 4.01 Transitional, XHTML 1.0 Transitional
-```
+```html
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
 ```
 
@@ -351,7 +353,7 @@ class 속성은 선언하지 않는다.
 meta, title, link, style, script 순서로 요소를 선언한다.
 
 * HTML5 (기본)
-```
+```html
 <head>
 <meta charset="utf-8">
 <title>메뉴 : 브랜드명 서비스</title>
@@ -367,7 +369,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 ```
 
 * HTML 4.01 Transitional, XHTML 1.0 Transitional
-```
+```html
 <head>
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
 <meta http-equiv="Content-Script-Type" content="text/javascript">
@@ -394,7 +396,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;fieldset&gt; &lt;legend&gt; <br>fieldset은 form 요소의 자식 노드로 선언하여 폼 컨트롤 요소들을 그루핑하기 위해 선언하고 legend는 fieldset 요소의 자식 요소로서 폼 컨트롤 요소들의 그룹 이름을 표현하기 위해 선언한다.
 
-```
+```html
 <form>
 <fieldset>
 <legend>개인정보</legend>
@@ -405,7 +407,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;input&gt; (type=text, password, file) <br>title 속성을 통해 스크린 리더 사용자는 주변 맥락에 대한 이해 없이 각 요소에 독립적으로 접근해도 폼을 이해할 수 있다.
 
-```
+```html
 <label for="user_id">아이디</label> <input type="text" id="user_id" name="user_id">
 
 <input type="password" id="user_password" name="user_password" title="비밀번호">
@@ -414,7 +416,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 > 동일한 스타일의 너비값이 다를 경우 style 속성를 이용하여 width값을 제어한다.
 
 * &lt;input&gt; (type=checkbox, radio)
-```
+```html
 <input type="radio" name="alignment" id="align_left"> 
 <label for="align_lft">왼쪽정렬</label>
 
@@ -423,12 +425,12 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 ```
 
 * &lt;input&gt; (type=image, button, submit) <br>type속성이 image 일 경우 alt 속성을 반드시 선언한다.
-```
+```html
 <input type="image" src="btn_confirm.gif" alt="확인">
 ```
 
 * &lt;button&gt; <br>type 속성을 선언한다. 
-```
+```html
 <button type="button">열기</button>
 <button type="submit">전송</button>
 ```
@@ -436,7 +438,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 * &lt;select&gt; <br>동일한 스타일의 셀렉트 박스이나 너비값이 다르면 선택적으로 style 애트리뷰트를 이용하여 width값을
 제어한다.
 
-```
+```html
 <label for="grade">등급</label>
 <select id="grade" style="width:100px">
 <option>1등급</option>
@@ -450,7 +452,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;textarea&gt; <br>cols, rows 속성를 선언한다.
 
-```
+```html
 <textarea name="contents" cols="30" rows="5" title="내용"></textarea>
 ```
 
@@ -460,19 +462,19 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;table&gt; <br>표의 요약 내용을 표기해야 할 때 summary 속성을 선택적으로 사용할 수 있다.
 
-```
+```html
 <table summary="표 요약 내용">
 ```
 
 * &lt;caption&gt; <br>표의 제목을 표현하기 위해 사용한다. caption 요소는 반드시 선언한다.
 
-```
+```html
 <caption>표 제목/caption>
 ```
 
 * &lt;colgroup&gt; <br>col 요소를 그루핑하여 디자인을 제어할 때 선언한다. 이 요소는 선택적으로 사용한다.
 
-```
+```html
 <colgroup>
 <col>
 </colgroup>
@@ -480,7 +482,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;col&gt; <br>width, span 속성을 아래와 같이 선택적으로 선언한다.
 
-```
+```html
 <col>
 <col style="width:100px">
 <col style="width:50%">
@@ -489,7 +491,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;thead&gt; <br>표 머리글을 그루핑할 때 선언한다.
 
-```
+```html
 <thead>
 <tr>
 <th>구분</th>
@@ -501,7 +503,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;tfoot&gt; <br>표 바닥글을 그루핑할 때 선택적으로 선언한다. tfoot 요소는 thead와 tbody 요소 사이에 위치해야 한다. 
 
-```
+```html
 <thead>
 ...
 </thead>
@@ -521,7 +523,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;th&gt; <br>scope, abbr, id 속성을 선언한다. scope 속성은 반드시 선언해야 한다.(id, Headers 사용 시 선언하지 않음). abbr과 id애트리뷰느는 선택적으로 선언한다.
 
-```
+```html
 <th scope="col" abbr="가격">음식값</th>
 ```
 
@@ -532,7 +534,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 * &lt;tbody&gt; <br>표 본문을 그루핑하기 위해 선언한다. 테이블의 본문(body)이 하나이고 <thead>나 <tfoot>이 없을 경우
 생략할 수 있다.
 
-```
+```html
 <tbody>
 <tr>
 <th scope="row">자장면</th>
@@ -543,7 +545,7 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 ```
 
 * 올바른 예
-```
+```html
 <table summary="짬뽕은 자장면보다 500원 비싸고 열량이 50kcal 높다">
 <caption>자장면과 짬뽕의 가격과 열량 비교</caption>
 <col span="2" style="width:100%">
@@ -580,19 +582,19 @@ meta, title, link, style, script 순서로 요소를 선언한다.
 
 * &lt;a&gt; <br>href, target, title 애트리뷰트를 선택적으로 선언한다.
 
-```
+```html
 <a href="print.nhn" target="_blank" title="새창">인쇄하기</a>
 ```
 
 * &lt;img&gt; <br>src, width, height, title, alt, usemap 속성을 선택적으로 선언한다.
 
-```
+```html
 <img src="logo.gif" width="30" height="10" title="고객센터" alt="고객지원" usemap="#help">
 ```
 
 * &lt;map&gt; <br>map 요소의 name 속성을 선언하여 img 요소의 usemap 속성과 같은 이름으로 커플링한다.
 
-```
+```html
 <img src="img_main.gif" width="696" height="196" title="한글날이벤트" alt="한글날이벤트, 한글을
 글꼴로 나눕니다" usemap="#help">
 <map name="help">
@@ -603,15 +605,16 @@ alt="고객센터, 모든 궁금증이 해결되는 곳">
 
 * &lt;area&gt; <br>shape, coords, href, target, title, alt 속성을 선택적으로 선언한다.
 
-```
+```html
 <area shape="rect" coords="506,48,608,139" href="#" target="_blank" title="새창" alt="고객센터, 모든 궁금증이 해결되는 곳">
 ```
 
 * &lt;iframe&gt; <br>src, width, height, title, frameborder, marginwidth, marginheight, scrolling 속성을 선언한다.
 
-```
+```html
 <iframe src="nbox.html" width="410" height="800" title="공지사항 게시판" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 ```
+
 > **참고**<br>
 > frame을 포함하는 페이지의 도메인과 iframe에서 불러오는 페이지의 도메인이 다르면, 크로스 도메인 설정을 위해 별도의 소스 코드가 추가되어 성능에 영향을 줄 수 있다.
 
@@ -626,7 +629,8 @@ alt="고객센터, 모든 궁금증이 해결되는 곳">
 **3.8.7 초기파일** <code>HTML</code>
 
 * 웹사이트
-```<!DOCTYPE html>
+```html
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -661,7 +665,8 @@ alt="고객센터, 모든 궁금증이 해결되는 곳">
 ```
 
 * 모바일 웹사이트
-```<!doctype html>
+```html
+<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -718,68 +723,82 @@ CSS는 사용 가능한 Hack과 CSS3 속성을 제외하고 W3C Validation을 �
 url 데이터 타입에는 작은 따옴표를 사용하지 않는다.
 
 * 잘못된 예
-<pre><code>charset "utf-8";
+```css
+charset "utf-8";
 .class {
   font-family: 돋움; 
   filter:progid: DXImageTransform.Microsoft.AlphaImageLoader(src="fill.png", sizingMethod="scale"); 
   background: url('bg.gif') no-repeat; 
   content: "Chapter"
 }
-</code></pre>
+```
 
 * 올바른 예
-<pre><code>charset "utf-8";
+```css
+charset "utf-8";
+
 .class {
   font-family: '돋움'; 
   filter:progid: DXImageTransform.Microsoft.AlphaImageLoader(src='fill.png', zingMethod='scale'); 
   background: url(bg.gif) no-repeat; 
   content: 'Chapter:'
 }
-</code></pre>
+```
 
 **4.1.4 마지막 세미콜론 사용 지양** <code>CSS</code><br>
 마지막 속성의 세미콜론(;)은 삭제한다.
 
 * 잘못된 예
-<pre><code>.class {width: 100px; height: 100px;}</code></pre>
+```css
+.class {width: 100px; height: 100px;}
+```
 
 * 올바른 예
-<pre><code>.class {width: 100px; height: 100px}</code></pre>
+```css
+.class {width: 100px; height: 100px}
+```
 
 ### 4.2 들여쓰기 <code>CSS</code>
 CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호”{}”가 중첩되는 경우 예외로 한다
 
 * 잘못된 예
-<pre><code></code>#content{border:1px solid #000}
+```css
+#content{border:1px solid #000}
   #content .class{color:#000}
 
 @media all and (minwidth:480px){.vod_wrp2{height:278px}}
-</pre>
+```
 
 * 올바른 예
-<pre><code>#content{border:1px solid #000}
+```css
+#content{border:1px solid #000}
 #content .class{color:#000}
 
 @media all and (min-width:480px){
   .vod_wrp2{height:278px}
 }
-</code></pre>
+```
 
 ### 4.3 공백 <code>CSS</code> 
 쉼표로 구분되는 선택자 간 공백, 속성 간 공백 및 속성 값 사이 공백, 중괄호 좌, 우 공백은 제거한다.
 
 * 잘못된 예
-<pre><code>a:hover, a:active, a:focus { text-decoration:none; color:#000 }</code></pre>
+```css
+a:hover, a:active, a:focus { text-decoration:none; color:#000 }
+```
 
 * 올바른 예
-<pre><code>a:hover,a:active,a:focus{text-decoration:none;color:#000}</code></pre>
+```css
+a:hover,a:active,a:focus{text-decoration:none;color:#000}
+```
 
 ### 4.4 빈줄 (Line Break)<code>CSS</code>
 의미 있는 객체를 구분하기 위하여 코드 그룹 간 1줄씩 빈 줄을 넣을 수 있다. 단, 빈 줄의 간격은 1줄을
 초과하지 않게 한다.
 
 * 잘못된 예
-<pre><code>/* 그룹 1 */
+```css
+/* 그룹 1 */
 .class1{border:1px solid #000}
 .class1 img{border:1px solid #000}
 빈 줄
@@ -787,23 +806,25 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
 /* 그룹 2 */
 .class2{border:1px solid #eee}
 .class2 img{border:1px solid #eee}
-</code></pre>
+```
 
 * 올바른 예
-<pre><code>/* 그룹 1 */
+```css
+/* 그룹 1 */
 .class1{border:1px solid #000}
 .class1 img{border:1px solid #000}
 빈 줄
 /* 그룹 2 */
 .class2{border:1px solid #eee}
 .class2 img{border:1px solid #eee}
-</code></pre>
+```
 
 ### 4.5 줄바꿈 <code>CSS</code>
 속성, 속성 값 사이 줄 바꿈은 허용하지 않는다. 단, 선택자와 중괄호”{}”가 중첩되는 경우 예외로 한다.
 
 * 잘못된 예
-<pre><code>.class1,
+```css
+.class1,
 .class2,
 .class3{
   width:
@@ -812,10 +833,12 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
     #000
 }
 
-@media print{#header{display:none}}</code></pre>
+@media print{#header{display:none}}
+```
 
 * 올바른 예
-<pre><code>.class1,.class2,.class3{width:100px;color:#000}
+```css
+.class1,.class2,.class3{width:100px;color:#000}
 
 .class1,
 .class2,
@@ -823,13 +846,16 @@ CSS 코드를 작성할 때는 들여쓰기를 하지 않는다. 단, 중괄호�
 
 @media print{
   #header{display:none}
-}</code></pre>
+}
+```
 
 ### 4.6 인코딩 (Encoding)<code>CSS</code>
 폰트 이름이 영문이 아닐 때 이를 브라우저에서 바르게 표현하고, HTML에서 불러온 스타일을 제대로
 렌더링하려면 반드시 CSS 인코딩을 선언해야 한다. 
 
-<pre><code>@charset "utf-8";</code></pre>
+```css
+@charset "utf-8";
+```
 
 > HTML과 동일한 인코딩을 문서 첫 줄에 공백 없이 선언한다. 
 > 파일을 저장할 때는 반드시 선언한 인코딩과 동일한 인코딩을 선택한다.
@@ -845,14 +871,18 @@ id 선택자는 2.2 id 및 class 네이밍 규칙에서 정의한 레이아웃(w
 대응 범위에 인터넷 익스플로러 6.0 브라우저 환경이 포함 될 경우 다중선택자 오류가 발생하므로 id와 class, class와 class 간의 다중선택자를 사용하지 않는다.
 
 * 잘못된 예
-<pre><code>.class{width:980px}
+```css
+.class{width:980px}
 .class.bg{background:yellow}
-.class.bg_v1{background:green}</code></pre>
+.class.bg_v1{background:green}
+```
 
 * 올바른 예
-<pre><code>.class{width:980px}
+```css
+.class{width:980px}
 .bg{background:yellow}
-.bg_v1{background:green}</code></pre>
+.bg_v1{background:green}
+```
 
 >참고<br>
 >다중선택자란 두 선택자의 조합에 의해 속성이 부여되는 경우를 의미한다.<br>
@@ -862,14 +892,16 @@ id 선택자는 2.2 id 및 class 네이밍 규칙에서 정의한 레이아웃(w
 >택자를 무시하는 버그가 있으며, class와 class 간의 다중선택자를 잘못 해석하는 버그가 있다.<br>
 >이와 같은 버그를 방지하기 위해 다중선택자를 사용하지 않도록 한다.
 
-<pre><code><style>
+```css
+<style>
 .class{width:980px}
 .bg{background:yellow}
 .bg_v1{background:green}
 </style>
 
-&lt;p class="class bg"&gt;다중선택자&lt;/p&gt;
-&lt;p class="class bg_v1"&gt;다중선택자&lt;/p&gt;</code></pre>
+<p class="class bg">다중선택자</p>
+<p class="class bg_v1">다중선택자</p>
+```
 
 ### 4.8. 성질 (property)<code>CSS</code><br>
 **4.8.1 성질 선언 순서** <code>CSS</code><br>
@@ -920,10 +952,14 @@ background-position, background-size, background-attachment, background-origin, 
 선언 시 한글, 영문 폰트를 모두 선언한다.
 
 * 잘못된 예
-<pre><code>font-family:'돋움'</code></pre>
+```css
+font-family:'돋움'
+```
 
 * 올바른 예
-<pre><code>font-family:'돋움',dotum</code></pre>
+```css
+font-family:'돋움',dotum
+```
 
 ### 4.9 z-index
 
@@ -934,7 +970,7 @@ z-index 속성의 값 범위는 최소 10, 최고 1000이며, 10 단위로 증�
 미디어 타입 선언을 위한 명령문(중괄호 포함)은 다음과 같이 세부 스타일을 지정하는 명령문과 줄로 구분한다.
 인쇄를 위한 미디어 타입은 기본 CSS 파일의 가장 아랫부분에 선언한다.
 
-```
+```css
 /* For Print */
 @media print{
     #header,.snb,.aside{display:none}
@@ -977,7 +1013,7 @@ CSS 선언 타입은 크게 세 가지로 분류하며, 용도에 맞게 사용�
 CSS를 선언하는 가장 기본적인 방식으로, CSS 파일이 별도로 존재하는 형태이다. link 요소를 통해 HTML과
 CSS 파일을 연결한다. 작성 예는 다음과 같다.
 
-```
+```css
 <link rel="stylesheet" type="text/css" href="../css/service_name.css">
 ```
 
@@ -985,7 +1021,7 @@ CSS 파일을 연결한다. 작성 예는 다음과 같다.
 HTML 파일의 head 안에 스타일을 선언하는 방식으로, 단발성 페이지의 CSS 분량이 작을 경우 사용한다.
 작성 예는 다음과 같다.
 
-```
+```css
 <style type="text/css">
 ...
 </style>
@@ -996,19 +1032,19 @@ HTML의 개별 요소에 style 속성을 이용하여 스타일을 선언하는 
 하는 경우 사용한다. 속성 값에 사용되는 %와 같은 특수기호는 Character entity references로 변환하지
 않는다. 작성 예는 다음과 같다.
 
-```
+```css
 <div style="top:0;left:50%"></div>
 ```
 
 ### 4.13 주석
 
 * 신규 주석
-```
+```css
 /* 주석 내용 */
 ```
 
 * 추가 주석
-```
+```css
 /* [WHB DEV PJH 180122] 오류 추가 */
 ```
 
