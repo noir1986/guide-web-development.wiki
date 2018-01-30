@@ -510,6 +510,18 @@ $cryptography.aes = (function(){
         * @type String
         */
         cipher: function ( input, w ) {
+            ...
+        },
+        /**
+        * 키 확장
+        * @function
+        * @author 박지훈
+        * @param {String} key 키 값
+        * @returns {Array} 확장된 키 값
+        * @type Array
+        */
+        keyExpansion: function ( key ) {
+            ...
         }
     }
 })();
