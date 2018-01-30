@@ -127,7 +127,7 @@ var order = {
 var elHeader = document.getElementById("header");
 
 // json
-var jsonOrder = {
+var dataOrder = {
     seq: 2018,
     name: "Gundam Versers",
     price: 25000
