@@ -51,7 +51,7 @@ private은 '_'로 시작
 **2.1.1 변수**
 
 * 잘못된 예
-```
+```javascript
 // 숫자, 문자, 불린, 객체, 정규식
 var CAT = "rusian blue"; // 대문자 사용
 var Age = 6; //파스칼 케이스 사용
@@ -61,7 +61,7 @@ var privateObjectName = "cat"; // Private 변수
 ```
 
 * 올바른 예
-```
+```javascript
 // 숫자, 문자, 불린, 객체, 정규식
 var cat = "rusian blue";
 var age = 6;
