@@ -19,7 +19,7 @@
 * [시작하기(none)](https://github.com/noir1986)
 * [코딩협약](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD)
 ### _Advanced
-* [jQuery(none)](https://github.com/noir1986)
+* [jQuery](https://github.com/noir1986/guide-web-development/wiki/%EC%A0%9C%EC%9D%B4%EC%BF%BC%EB%A6%AC)
 * [VEW.JS(none)](https://github.com/noir1986)
 ### _Appendix
 * [압축(none)](https://github.com/noir1986)
