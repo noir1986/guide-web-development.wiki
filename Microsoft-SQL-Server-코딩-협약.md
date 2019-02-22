@@ -17,3 +17,5 @@
 * [10. 조건 확인](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#10-%EC%A1%B0%EA%B1%B4-%ED%99%95%EC%9D%B8)
 * [11.반환](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#11-%EB%B0%98%ED%99%98)
 
+[SQL Server 2017 예약어](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql?view=sql-server-2017)
+
