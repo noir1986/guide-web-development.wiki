@@ -4,7 +4,10 @@ Microsoft AdventureWorks 샘플을 참고 하였습니다.
 
 https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?view=sql-server-2017
 
-## File Header
+
+## 주석
+
+### File Header
 ```
 /*============================================================================
   File:       sample.sql
