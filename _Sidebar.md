@@ -53,6 +53,7 @@
 ### _Basic
 * [시작하기(none)](https://github.com/noir1986)
 * [코딩협약](https://github.com/noir1986/guide-web-development/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD)
+* [코딩협약/주석](https://github.com/noir1986/guide-web-development/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD-(%EC%A3%BC%EC%84%9D))
 ### _Advanced
 ### _Appendix
 ### _Tip&Tech
