@@ -12,8 +12,8 @@ camelCase, backgroundColor, className
 각 단어의 첫 문자를 대문자로 표시하되, 이름의 첫 문자는 소문자로 적는다.
 
 ```
-className
-objectType
+class*N*ame
+object*T*ype
 ```
 
 ### 대문자 카멜 케이스 (UpperCamelCase), 파스칼 케이스 (PascalCase)
