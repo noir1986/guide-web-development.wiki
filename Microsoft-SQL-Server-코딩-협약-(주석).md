@@ -36,6 +36,6 @@
   이 코드 샘플에 대한 자세한 내용은 자료를 참조하십시오.
 ============================================================================*/
 
->**참고**\
+>**참고**
 >Microsoft AdventureWorks 샘플을 참고 하였습니다. 
 >https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?view=sql-server-2017
