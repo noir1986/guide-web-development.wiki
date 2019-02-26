@@ -21,6 +21,8 @@
 
 ### 1.1 예약어 (Reserved Keyword)
 
+[SQL Server 2017 예약어](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql?view=sql-server-2017)
+
 ### 1.2 변수 (Variable)
 
 ### 1.3 테이블 (Table) 
@@ -38,6 +40,4 @@
 **1.5.3 집계 함수**
 
 **1.5.3 시스템 함수**
-
-[SQL Server 2017 예약어](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql?view=sql-server-2017)
 
