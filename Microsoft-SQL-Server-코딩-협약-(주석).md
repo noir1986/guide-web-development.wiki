@@ -7,19 +7,19 @@ https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?vi
 ## File Header
 ```
 /*============================================================================
-  File:     sample.sql
+  File:       sample.sql
 
-  Summary:  샘플입니다.  
+  Summary:    샘플입니다.  
 
   Dependancy: > [master].[sys].[databases]
               < [AdventureWorks].[dbo].[DatabaseLog]
   
   Example:    EXEC [dbo].[StoredProcedure] 'a', 1000
 
-  Version:  1.01.0
-  Author:   박지훈
-  Date:     2019-02-26
-  Updated:  2019-02-26
+  Version:    1.01.0
+  Author:     박지훈
+  Date:       2019-02-26
+  Updated:    2019-02-26
 
 ------------------------------------------------------------------------------
   이 파일은 Microsoft SQL Server 코드 샘플의 일부입니다.
