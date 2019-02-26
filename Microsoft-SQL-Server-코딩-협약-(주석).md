@@ -1,9 +1,5 @@
 # **Coding Convention** <br> for Markup Languages (Microsoft SQL Server)
 
-Microsoft AdventureWorks 샘플을 참고 하였습니다. 
-
-https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?view=sql-server-2017
-
 ### 목차
 
 * [용어](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#1-%EC%9A%A9%EC%96%B4)
@@ -40,3 +36,9 @@ https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?vi
   이 코드 샘플에 대한 자세한 내용은 자료를 참조하십시오.
 ============================================================================*/
 ```
+
+`
+Microsoft AdventureWorks 샘플을 참고 하였습니다. 
+
+https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?view=sql-server-2017
+`
