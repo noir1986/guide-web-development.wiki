@@ -14,6 +14,8 @@ https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?vi
   Dependancy: > [master].[sys].[databases]
               < [AdventureWorks].[dbo].[DatabaseLog]
   
+  Example:    EXEC [dbo].[StoredProcedure] 'a', 1000
+
   Version:  1.01.0
   Author:   박지훈
   Date:     2019-02-26
