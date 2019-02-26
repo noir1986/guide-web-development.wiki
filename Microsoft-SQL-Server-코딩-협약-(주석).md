@@ -4,8 +4,13 @@ Microsoft AdventureWorks 샘플을 참고 하였습니다.
 
 https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?view=sql-server-2017
 
+## 주석 (Comments)
 
-## 주석
+주석은 코드의 이해를 돕기 위한 보조문이다. 주석에는 한 줄 주석과 여러 줄 주석 두 가지가 있다. 주석은 설명하려는 구문에 맞춰 들여쓰기한다. 문장의 끝에 주석을 작성할 경우, 한 줄 주석을 사용하며 공백을 추가한다. [한 줄 주석]
+
+### 일반 주석 (단일 행)
+
+### 일반 주석 (복수 행)
 
 ### File Header
 ```
