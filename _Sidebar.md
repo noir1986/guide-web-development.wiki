@@ -49,7 +49,7 @@
 ### _Appendix
 ### _Tip&Tech
 
-# **MSSQL**
+# **Microsoft SQL Server**
 ### _Basic
 * [시작하기(none)](https://github.com/noir1986)
 * [코딩협약](https://github.com/noir1986/guide-web-development/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD)
