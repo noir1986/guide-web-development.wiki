@@ -81,7 +81,7 @@ camel**case, background**color, class_name
 
 | 접두사 | 데이터 유형 | 설명 |
 | ------------- | ------------- | ------------- |
-| g_ | - | 네임스페이스의 글로벌 변수 |
+| g_ | - | 네임스페이스의 전역 변수 |
 | m_ | - | 클래스의 멤버 변수 |
 | s_ | - | 클래스의 static 변수 |
 | c_ | -| 함수의 static 변수 |
@@ -90,9 +90,9 @@ camel**case, background**color, class_name
 
 | 일반 표기법 | 소문자 카멜 케이스 표기법 | 설명 |
 | ------------- | ------------- | ------------- |
-| Class Name | strClassName | 클래스 명  |
-| object Type | objectType | 클래스 명  |
-| background Color | backgroundColor | 클래스 명  |
+| Class Name | strClassName | 클래스 명 문자열 |
+| Sale Price | nSalePrice | 판매 금액 정수 |
+| object Type | g_arrType | 전역 유형 배열  |
 
 [목차로 돌아가기](https://github.com/noir1986/guide-web-development/wiki#%EB%AA%A9%EC%B0%A8)
 
