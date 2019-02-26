@@ -12,7 +12,7 @@
 ## 1. 표기법
 언어마다 권장하는 표기법이 다르고, 하나의 프로젝트에서 여러 표기법을 혼용하여 사용 할 경우 가독성이 좋지 않다.
 
-### 1.1.1. 소문자 lowerCamelCase, headlessCamelCase
+### 1.1. 소문자 lowerCamelCase, headlessCamelCase
 
 단봉낙타 표기법이라고도 한다.
 보통 카멜 케이스라고 하면 lower 카멜 케이스를 의미한다.
@@ -24,18 +24,18 @@
 | object Type | objectType | 클래스 명  |
 | background Color | backgroundColor | 클래스 명  |
 
-### 1.1.2. 대문자 카멜 케이스 (UpperCamelCase), 파스칼 케이스 (PascalCase)
+### 1.2. 대문자 카멜 케이스 (UpperCamelCase), 파스칼 케이스 (PascalCase)
 CamelCase, BackgroundColor, ClassName
 쌍봉낙타 표기법이라고도 한다.
 전체 이름의 첫 문자를 포함한 각 단어의 첫 문자를 대문자로 표시한다.
 
-### 1.1.3. 스네이크 케이스 (snake_case)
+### 1.3. 스네이크 케이스 (snake_case)
 camel**case, background**color, class_name
 각 단어의 사이를 언더바_로 구분해주는 표기법이다.
 
-### 1.1.4. kebab-case, spinal-case, Train-Case, Lisp-case
+### 1.4. kebab-case, spinal-case, Train-Case, Lisp-case
 
-### 1.1.5. 헝가리안 표기법 (Hungarian Notation)
+### 1.5. 헝가리안 표기법 (Hungarian Notation)
 컴퓨터 프로그래밍에서 변수 및 함수의 이름 인자 앞에 데이터 타입을 명시하는 표기법이다.<br>
 80년대 당시에는 IDE라는게 다들 부실했기 때문에 사용되기 시작했지만 지금은 MS도 공식 가이드라인에서 
 사용하지 말 것을 권고하고 있다.
@@ -48,17 +48,26 @@ camel**case, background**color, class_name
 * 데이터 유형이 변경될 경우 변수 및 함수 명을 변경해야 한다.
 * 인자의 명칭을 기억하기 쉽지 않다.
 
-| 일반 표기법 |  | 소문자 카멜 케이스 표기법 |
-| ------------- | ------------- | ------------- |
-| Class Name | strClassName | 클래스 명  |
-| object Type | objectType | 클래스 명  |
-| background Color | backgroundColor | 클래스 명  |
-
+**공통**
 | 접두어 | 데이터 유형 |
 | ------------- | ------------- |
 | b | className |
 |  | objectType |
 | background Color | backgroundColor |
+
+**OOP**
+| 접두어 | 데이터 유형 |
+| ------------- | ------------- |
+| b | className |
+|  | objectType |
+| background Color | backgroundColor |
+
+
+| 일반 표기법 |  | 소문자 카멜 케이스 표기법 |
+| ------------- | ------------- | ------------- |
+| Class Name | strClassName | 클래스 명  |
+| object Type | objectType | 클래스 명  |
+| background Color | backgroundColor | 클래스 명  |
 
 [목차로 돌아가기](https://github.com/noir1986/guide-web-development/wiki#%EB%AA%A9%EC%B0%A8)
 
