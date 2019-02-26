@@ -60,7 +60,7 @@ camel**case, background**color, class_name
 |  | objectType |
 | background Color | backgroundColor |
 
-[목차로 돌아가기](https://github.com/noir1986/guide-web-development/wiki/HTML,-CSS-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
+[목차로 돌아가기](https://github.com/noir1986/guide-web-development/wiki#%EB%AA%A9%EC%B0%A8)
 
 ## 2 소스 파일 기본 사항
 ### 파일 명
@@ -68,6 +68,8 @@ camel**case, background**color, class_name
 
 ### 파일 인코딩 : UTF-8
 소스 파일은 UTF-8 로 인코딩됩니다 
+
+[목차로 돌아가기](https://github.com/noir1986/guide-web-development/wiki#%EB%AA%A9%EC%B0%A8)
 
 ## 3. IDE(통합 개발 환경) 및 에디터
 ### Notepad++
@@ -87,3 +89,5 @@ Adobe에서 개발한 오픈소스 웹 에디터로 실시간 미리보기(크�
 ### Visual Studio Code
 >**참고**\
 >공식 사이트 및 다운로드 : https://code.visualstudio.com/
+
+[목차로 돌아가기](https://github.com/noir1986/guide-web-development/wiki#%EB%AA%A9%EC%B0%A8)
