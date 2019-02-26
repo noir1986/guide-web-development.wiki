@@ -38,4 +38,4 @@
 ```
 
 >**참고**\
->공식 사이트 및 다운로드 : https://atom.io
+>GitHub Microsft Repository : https://github.com/Microsoft/sql-server-samples
