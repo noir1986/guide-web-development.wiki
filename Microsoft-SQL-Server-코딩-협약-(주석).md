@@ -7,29 +7,16 @@ https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?vi
 ## File Header
 ```
 /*============================================================================
-  File:     instawdb.sql
+  File:     sample.sql
 
-  Summary:  Creates the AdventureWorks sample database. Run this on
-  any version of SQL Server (2008R2 or later) to get AdventureWorks for your
-  current version.  
+  Summary:  샘플입니다.  
 
-  Date:     October 26, 2017
-  Updated:  October 26, 2017
+  Date:     2019-02-26
+  Updated:  2019-02-26
 
 ------------------------------------------------------------------------------
-  This file is part of the Microsoft SQL Server Code Samples.
+  이 파일은 Microsoft SQL Server 코드 샘플의 일부입니다.
 
-  Copyright (C) Microsoft Corporation.  All rights reserved.
-
-  This source code is intended only as a supplement to Microsoft
-  Development Tools and/or on-line documentation.  See these other
-  materials for detailed information regarding Microsoft code samples.
-
-  All data in this database is ficticious.
-  
-  THIS CODE AND INFORMATION ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY
-  KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
-  IMPLIED WARRANTIES OF MERCHANTABILITY AND/OR FITNESS FOR A
-  PARTICULAR PURPOSE.
+  이 코드 샘플에 대한 자세한 내용은 자료를 참조하십시오.
 ============================================================================*/
 ```
