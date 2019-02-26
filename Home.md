@@ -10,14 +10,11 @@
 단봉낙타 표기법이라고도 한다.
 보통 카멜 케이스라고 하면 lower 카멜 케이스를 의미한다.
 각 단어의 첫 문자를 대문자로 표시하되, 이름의 첫 문자는 소문자로 적는다.
-
-```
-className
-objectType
-camelCase
-backgroundColor
-className
-```
+| 일반 표기법 |  | 소문자 카멜 케이스 표기법 |
+| ------------- | ------------- | ------------- |
+| Class Name | className | 클래스 명  |
+| object Type | objectType | 클래스 명  |
+| background Color | backgroundColor | 클래스 명  |
 
 ### 대문자 카멜 케이스 (UpperCamelCase), 파스칼 케이스 (PascalCase)
 CamelCase, BackgroundColor, ClassName
