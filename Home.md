@@ -52,23 +52,43 @@ camel**case, background**color, class_name
 
 **공통**
 
-| 접두어 | 데이터 유형 |
-| ------------- | ------------- |
-| b | className |
-|  | objectType |
-| background Color | backgroundColor |
+| 접두사 | 데이터 유형 | 설명 |
+| ------------- | ------------- | ------------- |
+| b | byte, boolean, bit | 참, 거짓 |
+| n | int, short | 정수 |
+| i | int, short | 인덱스 |
+| c | int, short | 크기 |
+| l | long, bigint | - |
+| f | float | - |
+| d, db | double | - |
+| ld | long double | - |
+| w | word | - |
+| dw | double word | - |
+| qw | quad word | - |
+| ch | char | - |
+| sz | quad word | NULL로 끝나는 문자열 |
+| str | string | NULL로 끝나는 문자열 |
+| arr | quad word | NULL로 끝나는 문자열 |
+| p | pointer | 16bit, 32bit |
+| lp | long pointer | 64bit |
+| psz | long pointer | 16bit, 32bit |
+| lpsz | long pointer | 64bit |
+| fn | function | 함수 |
+| pfn | pointer function | 16bit, 32bit |
+| lpfn | long pointer function  | 64bit |
 
 **OOP**
 
-| 접두어 | 데이터 유형 |
-| ------------- | ------------- |
-| b | className |
-|  | objectType |
-| background Color | backgroundColor |
+| 접두사 | 데이터 유형 | 설명 |
+| ------------- | ------------- | ------------- |
+| g_ | - | 네임스페이스의 글로벌 변수 |
+| m_ | - | 클래스의 멤버 변수 |
+| s_ | - | 클래스의 static 변수 |
+| c_ | -| 함수의 static 변수 |
 
-** 예
+**예**
 
-| 일반 표기법 |  | 소문자 카멜 케이스 표기법 |
+| 일반 표기법 | 소문자 카멜 케이스 표기법 | 설명 |
 | ------------- | ------------- | ------------- |
 | Class Name | strClassName | 클래스 명  |
 | object Type | objectType | 클래스 명  |
