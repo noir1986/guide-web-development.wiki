@@ -41,14 +41,17 @@ camel**case, background**color, class_name
 사용하지 말 것을 권고하고 있다.
 
 **장점**
+
 * 데이터 유형을 변수명에서 바로 추정 할 수 있다.
 * 같은 의미를 가지는 서로 다른 유형의 변수가 있을때 충동을 방지 할 수 있다.
 
 **단점**
+
 * 데이터 유형이 변경될 경우 변수 및 함수 명을 변경해야 한다.
 * 인자의 명칭을 기억하기 쉽지 않다.
 
 **공통**
+
 | 접두어 | 데이터 유형 |
 | ------------- | ------------- |
 | b | className |
@@ -56,12 +59,14 @@ camel**case, background**color, class_name
 | background Color | backgroundColor |
 
 **OOP**
+
 | 접두어 | 데이터 유형 |
 | ------------- | ------------- |
 | b | className |
 |  | objectType |
 | background Color | backgroundColor |
 
+** 예
 
 | 일반 표기법 |  | 소문자 카멜 케이스 표기법 |
 | ------------- | ------------- | ------------- |
