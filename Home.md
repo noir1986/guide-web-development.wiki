@@ -28,10 +28,23 @@ camel**case, background**color, class_name
 
 ### kebab-case, spinal-case, Train-Case, Lisp-case
 
-### 헝가리안 표기법 (Hungarian notation)
-bCamelCase, szBackgrounColor, strClassName
-이름 앞에 변수의 타입을 접두어로 넣어주는 표기법이다.
-접두어의 종류에는 ch - char, db - double, str - string, b - boolean 등이 있다.
+### 헝가리안 표기법 (Hungarian Notation)
+컴퓨터 프로그래밍에서 변수 및 함수의 이름 인자 앞에 데이터 타입을 명시하는 표기법이다.
+80년대 당시에는 IDE라는게 다들 부실했기 때문에 사용되기 시작했지만 지금은 MS도 공식 가이드라인에서 
+사용하지 말 것을 권고하고 있다.
+
+| 일반 표기법 |  | 소문자 카멜 케이스 표기법 |
+| ------------- | ------------- | ------------- |
+| Class Name | strClassName | 클래스 명  |
+| object Type | objectType | 클래스 명  |
+| background Color | backgroundColor | 클래스 명  |
+
+| 접두어 | 데이터 유형 |
+| ------------- | ------------- |
+| b | className |
+|  | objectType |
+| background Color | backgroundColor |
+
 
 ## 소스 파일 기본 사항
 ### 파일 명
