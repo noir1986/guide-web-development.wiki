@@ -47,7 +47,7 @@
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 2. 네이밍
-
+* 데이터베이스, 테이블, 뷰, 프로그래밍 기능(저장 프로시저, 함수등...)은 Pascal Case로 표현한다.
 * 변수, 함수 카멜 케이스(Camel Casing)로 표현한다.
 * 배열은 복수형 이름을 사용한다.
 * 생성자는 파스칼 케이스 (Pascal Casing)로 표현한다.
