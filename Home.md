@@ -61,7 +61,7 @@ camel**case, background**color, class_name
 ### 파일 인코딩 : UTF-8
 소스 파일은 UTF-8 로 인코딩됩니다 
 
-## 에디터
+## IDE(통합 개발 환경) 및 에디터
 ### Notepad++
 무료 에디터 중 가장 알려진 오픈소스 에디터로 Syntax highlighting 등 기본적인 에디터 기능을 포함하며 FTP 를 포함한 여러가지 플러그인을 제공한다.
 >**참고**\
