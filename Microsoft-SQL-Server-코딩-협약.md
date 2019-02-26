@@ -17,5 +17,27 @@
 * [10. 조건 확인](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#10-%EC%A1%B0%EA%B1%B4-%ED%99%95%EC%9D%B8)
 * [11.반환](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#11-%EB%B0%98%ED%99%98)
 
+## 1. 용어
+
+### 1.1 예약어 (Reserved Keyword)
+
+### 1.2 변수 (Variable)
+
+### 1.3 테이블 (Table) 
+
+### 1.4 뷰 (View) 
+
+### 1.5 저장 프로시저 (Stored Procedure)
+
+### 1.6 함수 (Function) 
+
+**1.5.1 테이블 반환 함수**
+
+**1.5.2 스칼라 반환 함수**
+
+**1.5.3 집계 함수**
+
+**1.5.3 시스템 함수**
+
 [SQL Server 2017 예약어](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/reserved-keywords-transact-sql?view=sql-server-2017)
 
