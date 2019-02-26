@@ -12,8 +12,10 @@ https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?vi
   Summary:  샘플입니다.  
 
   Dependancy: > [master].[sys].[databases]
-            : < [AdventureWorks].[dbo].[DatabaseLog]
-
+              < [AdventureWorks].[dbo].[DatabaseLog]
+  
+  Version:  1.01.0
+  Author:   박지훈
   Date:     2019-02-26
   Updated:  2019-02-26
 
