@@ -47,10 +47,13 @@
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
 ## 2. 네이밍
+
 * 데이터베이스, 테이블, 뷰, 프로그래밍 기능(저장 프로시저, 함수등...)은 Pascal Case로 표현한다.
 * 변수는 카멜 케이스(Camel Case)로 표현한다.
 * 키, 제약 조건, 트리거, 인덱스는 스네이크 케이스로 표현한다.
 * SQL Server 에이전트는 한글로 표현한다.
 * 공백을 허용하지 않는다.
-* 예약어를 사용하지 않는다. (var, if, for)
+* 예약어를 사용하지 않는다. (SELECT, INSERT, UPDATE, DELETE...)
 * 대문자 약어는 대문자 그대로 사용한다. (HTML, JSON)
+
+[목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
