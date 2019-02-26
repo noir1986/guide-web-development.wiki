@@ -46,3 +46,15 @@
 
 [목차 돌아가기](https://github.com/noir1986/guide-web-development/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#%EB%AA%A9%EC%B0%A8)
 
+## 2. 네이밍
+
+* 변수, 함수 카멜 케이스(Camel Casing)로 표현한다.
+* 배열은 복수형 이름을 사용한다.
+* 생성자는 파스칼 케이스 (Pascal Casing)로 표현한다.
+* 공백을 허용하지 않는다.
+* 예약어를 사용하지 않는다. (var, if, for)
+* 대문자 약어는 대문자 그대로 사용한다. (HTML, JSON)
+* 상수는 대문자와 언더바(_)를 사용한다.
+* 이벤트 핸들러는 'on'으로 시작하여 사용한다.
+* 반환 값이 불린인 함수는 'is'로 시작하여 사용한다.
+* private은 '_'로 시작하여 사용한다.
