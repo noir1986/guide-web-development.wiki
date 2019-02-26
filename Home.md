@@ -11,6 +11,10 @@ camelCase, backgroundColor, className
 보통 카멜 케이스라고 하면 lower 카멜 케이스를 의미한다.
 각 단어의 첫 문자를 대문자로 표시하되, 이름의 첫 문자는 소문자로 적는다.
 
+```className
+objectType
+```
+
 ### 대문자 카멜 케이스 (UpperCamelCase), 파스칼 케이스 (PascalCase)
 CamelCase, BackgroundColor, ClassName
 쌍봉낙타 표기법이라고도 한다.
