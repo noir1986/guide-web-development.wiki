@@ -17,7 +17,7 @@ https://docs.microsoft.com/ko-kr/sql/samples/adventureworks-install-configure?vi
   Example:    EXEC [dbo].[StoredProcedure] 'a', 1000
 
   Version:    1.01.0
-  Author:     박지훈
+  Author:     [팀] 이름 (직책/직급)
   Date:       2019-02-26
   Updated:    2019-02-26
 
