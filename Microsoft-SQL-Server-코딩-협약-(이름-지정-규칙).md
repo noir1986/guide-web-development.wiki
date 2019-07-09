@@ -15,25 +15,21 @@
 * 예약어를 사용하지 않는다. (SELECT, INSERT, UPDATE, DELETE...)
 * 대문자 약어는 대문자 그대로 사용한다. (HTML, JSON)
 
+### 저장 프로시저 이름 지정 규칙 (Stored Procedure Naming Rule)<br>for Bebecook
+
+* 데이터베이스, 테이블, 뷰, 프로그래밍 기능(저장 프로시저, 함수등...)은 대문자 스네이크 표기법으로 표현한다.
+* 데이터베이스 및 스키마를 모두 표현한다.
+* 예약어, 시스템 함수, 시스템 프로시저등을 제외한 나머지 **"Square Brackets"**으로 표현한다.
+* 도메인을 따라 데이터 타입이 구성되어 있지 않으면 반드시 **"Convert"** 또는 **"Cast"**로 변환하여 표현한다.
+* 최종 출력되는 컬럼명이 표현 형태가 올바르지 않다면 반드시 Alias하여 표현한다.
+* 저장 프로시저 마지막에 **";번호"** 버전 지정(versioning)을 한다.
+
 * 잘못된 예
-```javascript
-// 숫자, 문자, 불린, 객체, 정규식
-var CAT = "rusian blue"; // 대문자 사용
-var Age = 6; //파스칼 케이스 사용
-var varNeutralization = true; // 예약어 사용
-var regex_number = /[0-9]/; // 언더바 사용
-var privateObjectName = "cat"; // Private 변수
+```sql
+ㅅㄷㄴㅅ
 ```
 
 * 올바른 예
-```javascript
-// 숫자, 문자, 불린, 객체, 정규식
-var CAT = "rusian blue"; // 대문자 사용
-var Age = 6; //파스칼 케이스 사용
-var varNeutralization = true; // 예약어 사용
-var regex_number = /[0-9]/; // 언더바 사용
-var privateObjectName = "cat"; // Private 변수
+```sql
+test
 ```
-
->****\
->#베베쿡
