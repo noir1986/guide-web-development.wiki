@@ -34,3 +34,6 @@ var varNeutralization = true; // 예약어 사용
 var regex_number = /[0-9]/; // 언더바 사용
 var privateObjectName = "cat"; // Private 변수
 ```
+
+>****\
+>#베베쿡
