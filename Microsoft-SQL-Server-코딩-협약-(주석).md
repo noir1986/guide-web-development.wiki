@@ -2,8 +2,8 @@
 
 ### 목차
 
-* [용어](https://github.com/noir1986/guide-web-development/wiki/Javascript-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD#1-%EC%9A%A9%EC%96%B4)
 * [주석](https://github.com/noir1986/guide-web-development/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD-(%EC%A3%BC%EC%84%9D))
+* [이름 지정 규칙](https://github.com/noir1986/bebecook-.NET-Core-2.0-integrated/wiki/Microsoft-SQL-Server-%EC%BD%94%EB%94%A9-%ED%98%91%EC%95%BD-(%EC%9D%B4%EB%A6%84-%EC%A7%80%EC%A0%95-%EA%B7%9C%EC%B9%99))
 
 ## 주석 (Comments)
 
